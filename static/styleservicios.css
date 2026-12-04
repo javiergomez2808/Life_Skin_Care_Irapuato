@@ -333,6 +333,14 @@ img { max-width: 100%; display: block; }
   font-size: 1.03rem;
 }
 
+/* Tratamientos nuevos que agrega la dueña desde la app (static/servicios.js): sin descripción desplegable */
+.service-card--app { padding: 0; overflow: hidden; }
+.service-card--app .service-card__toggle { cursor: default; }
+.service-card--app .service-card__image {
+  background-color: rgba(127, 91, 178, 0.08);
+  background-image: linear-gradient(135deg, rgba(126, 198, 221, 0.25), rgba(127, 91, 178, 0.25));
+}
+
 .reveal {
   opacity: 0;
   transform: translateY(36px) scale(0.98);
@@ -601,14 +609,6 @@ img { max-width: 100%; display: block; }
 .service-card__reserva { padding: 0 14px 14px; }
 .service-card__reserva .btn { width: 100%; }
 .contact__reserva { width: 100%; margin-bottom: 6px; }
-
-/* Tratamientos nuevos que agrega la dueña desde la app (static/servicios.js): sin descripción desplegable */
-.service-card--app { padding: 0; overflow: hidden; }
-.service-card--app .service-card__toggle { cursor: default; }
-.service-card--app .service-card__image {
-  background-color: rgba(127, 91, 178, 0.08);
-  background-image: linear-gradient(135deg, rgba(126, 198, 221, 0.25), rgba(127, 91, 178, 0.25));
-}
 
 /* Cursos: el próximo curso */
 .cursos__proximo {
