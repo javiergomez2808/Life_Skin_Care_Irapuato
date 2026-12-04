@@ -138,4 +138,10 @@
     width: 36px;
     height: 36px;
   }
+
+  /* Reserva, idioma y modo en un solo renglón: si no caben junto al nombre, el nombre se acomoda en dos líneas
+     (antes el botón de modo caía solo abajo y la barra medía 107 px; así mide 71) */
+  .topbar .nav {
+    flex-wrap: nowrap;
+  }
 }
