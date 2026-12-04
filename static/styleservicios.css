@@ -589,10 +589,11 @@ img { max-width: 100%; display: block; }
   margin-top: 18px;
 }
 
+/* El ancho sale de la proporción de cada foto (--proporcion, con width/height en el HTML): así el espacio queda
+   reservado antes de que la foto llegue y la página no salta al cargar. Hasta 420 px de alto (260 en celular). */
 .page-banner img {
-  width: auto;
-  max-width: 100%;
-  max-height: 420px;
+  width: min(100%, calc(420px * var(--proporcion, 16 / 9)));
+  height: auto;
   border-radius: var(--radius-lg);
   border: 1px solid var(--line);
   box-shadow: var(--shadow-soft);
@@ -600,7 +601,7 @@ img { max-width: 100%; display: block; }
 
 @media (max-width: 640px) {
   .page-banner img {
-    max-height: 260px;
+    width: min(100%, calc(260px * var(--proporcion, 16 / 9)));
     border-radius: var(--radius);
   }
 }
