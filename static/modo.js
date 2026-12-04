@@ -55,8 +55,11 @@
     var selector = document.getElementById("language-select");
     // Sin selector de idioma (el aviso de privacidad, solo en español): al final de la barra de arriba
     var barra = selector ? null : document.querySelector(".topbar .nav");
-    if ((!selector && !barra) || document.querySelector("[data-modo-boton]")) return;
-    boton = document.createElement("button");
+    // Cada página ya trae el botón (vacío) en su barra, para que su lugar esté apartado desde que se pinta y la
+    // página no salte; si alguna no lo trae, se agrega aquí
+    var enPagina = document.querySelector("[data-modo-boton]");
+    if (!enPagina && !selector && !barra) return;
+    boton = enPagina || document.createElement("button");
     boton.type = "button";
     boton.className = "modo-boton";
     boton.setAttribute("data-modo-boton", "");
@@ -70,14 +73,15 @@
       }
       pintar();
     });
+    if (!enPagina) {
+      if (selector) selector.parentNode.insertBefore(boton, selector.nextSibling);
+      else barra.appendChild(boton);
+    }
+    // Al cambiar de idioma: el nuevo viene en el propio cambio (la página lo guarda después)
     if (selector) {
-      selector.parentNode.insertBefore(boton, selector.nextSibling);
-      // Al cambiar de idioma: el nuevo viene en el propio cambio (la página lo guarda después)
       selector.addEventListener("change", function (e) {
         pintar(e.target.value);
       });
-    } else {
-      barra.appendChild(boton);
     }
     pintar();
   }
