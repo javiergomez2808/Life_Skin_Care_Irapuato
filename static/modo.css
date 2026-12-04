@@ -1,0 +1,141 @@
+/* Modo oscuro del sitio. static/modo.js pone <html data-modo="oscuro"> antes de pintar: lo que se eligió con el botón
+   (junto al idioma) o, si nunca se eligió, lo que tenga el celular o la computadora. Se carga al final en todas las
+   páginas. Solo cambia lo que en modo claro es claro (secciones crema, tarjetas, letras cafés); la barra de arriba, las
+   secciones café, las fotos y los botones se quedan como están. */
+
+[data-modo="oscuro"] {
+  --text: #f1e6df;
+  --muted: #d2bdb2;
+  --line: rgba(255, 236, 226, 0.14);
+  color-scheme: dark;
+}
+
+/* Fondo general (se ve en la portada y en las secciones café): el mismo café, más profundo */
+[data-modo="oscuro"] body {
+  background:
+    radial-gradient(900px 700px at 12% 6%, rgba(126, 198, 221, 0.1), transparent 62%),
+    radial-gradient(800px 620px at 88% 8%, rgba(180, 158, 213, 0.1), transparent 60%),
+    linear-gradient(180deg, #3a241d 0%, #2c1a15 36%, #1f130f 100%);
+}
+
+/* Secciones claras → café muy oscuro */
+[data-modo="oscuro"] .section--light,
+[data-modo="oscuro"] .section--cream,
+[data-modo="oscuro"] .section--alt {
+  background: linear-gradient(180deg, #1d1411, #221815);
+}
+
+[data-modo="oscuro"] .section--light,
+[data-modo="oscuro"] .section--light .section__head h2,
+[data-modo="oscuro"] .section--light .muted,
+[data-modo="oscuro"] .section--cream,
+[data-modo="oscuro"] .section--cream .section__head h2,
+[data-modo="oscuro"] .section--cream .muted {
+  color: var(--text);
+}
+
+/* Tarjetas y recuadros */
+[data-modo="oscuro"] .card {
+  background: linear-gradient(180deg, #2b1f1b, #251a17);
+}
+
+[data-modo="oscuro"] .service-card {
+  background: rgba(43, 31, 27, 0.96);
+}
+
+[data-modo="oscuro"] .stat,
+[data-modo="oscuro"] .highlight {
+  background: rgba(255, 245, 238, 0.06);
+}
+
+[data-modo="oscuro"] .carousel--reviews {
+  background: #2b1f1b;
+}
+
+[data-modo="oscuro"] .service-card__media span {
+  background: rgba(0, 0, 0, 0.4);
+  color: #ead6cc;
+}
+
+/* Letras cafés → crema */
+[data-modo="oscuro"] .stat__num,
+[data-modo="oscuro"] .service-card h3,
+[data-modo="oscuro"] .service-card__summary h3,
+[data-modo="oscuro"] .service-card__panel strong,
+[data-modo="oscuro"] .service-card__icon,
+[data-modo="oscuro"] .footer__links a:hover {
+  color: #f7ebe4;
+}
+
+[data-modo="oscuro"] .service-card__hint {
+  color: #e6cfc4;
+}
+
+[data-modo="oscuro"] .service-card__eyebrow {
+  background: rgba(180, 158, 213, 0.16);
+  border-color: rgba(180, 158, 213, 0.32);
+  color: #eadcf5;
+}
+
+/* Pie de página */
+[data-modo="oscuro"] .footer {
+  background: linear-gradient(180deg, #1a110e, #150e0b);
+}
+
+/* Pop-up de promociones */
+[data-modo="oscuro"] .promo-popup__overlay {
+  background: rgba(10, 6, 5, 0.72);
+}
+
+[data-modo="oscuro"] .promo-popup__dialog {
+  background: linear-gradient(180deg, #2b1f1b, #221815);
+}
+
+[data-modo="oscuro"] .promo-popup__title,
+[data-modo="oscuro"] .promo-popup__close {
+  color: #f7ebe4;
+}
+
+[data-modo="oscuro"] .promo-popup__close {
+  background: rgba(255, 245, 238, 0.1);
+}
+
+[data-modo="oscuro"] .promo-popup__close:hover {
+  background: rgba(255, 245, 238, 0.2);
+}
+
+/* El botón de modo, junto al idioma: igual que el selector de idioma, solo con el ícono */
+.modo-boton {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 12px;
+  border: 1px solid rgba(185, 225, 239, 0.45);
+  background: linear-gradient(135deg, #8f6252, #7f5bb2);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(47, 27, 21, 0.3);
+}
+
+.modo-boton:hover {
+  background: linear-gradient(135deg, #7a5244, #67479a);
+}
+
+.modo-boton:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(185, 225, 239, 0.32);
+}
+
+.modo-boton svg {
+  width: 18px;
+  height: 18px;
+}
+
+@media (max-width: 640px) {
+  .modo-boton {
+    width: 36px;
+    height: 36px;
+  }
+}
