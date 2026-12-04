@@ -299,6 +299,13 @@ img { max-width: 100%; display: block; }
   border-color: rgba(185, 225, 239, 0.5);
 }
 
+/* En una sección clara, la letra clara del botón no se veía (1:1): toma el color del texto de la página */
+.section--light .btn--ghost,
+.section--cream .btn--ghost {
+  color: var(--text);
+  border-color: rgba(74, 45, 36, 0.28);
+}
+
 .btn--sm { padding: 10px 12px; }
 
 .card {
