@@ -550,6 +550,10 @@ img { max-width: 100%; display: block; }
   background: rgba(255, 255, 255, 0.95);
 }
 
+/* Sobre la tarjeta blanca de reseñas, los puntos blancos no se veían: café translúcido (el activo sigue morado) */
+.carousel--reviews .carousel__dots .dot { background: rgba(74, 45, 36, 0.22); }
+.carousel--reviews .carousel__dots .dot.active { background: var(--purple-500); }
+
 .carousel--reviews .carousel__slide {
   min-height: 260px;
   padding: 36px 52px;
@@ -613,7 +617,8 @@ img { max-width: 100%; display: block; }
   /* Reviews */
   .carousel--reviews .carousel__slide {
     min-height: 160px;
-    padding: 22px 24px;
+    /* A los lados, el espacio de las flechas (12 px + 34 px): si no, tapaban el principio del texto */
+    padding: 22px 52px;
   }
   .review-slide p { font-size: 0.96rem; }
   .review-slide h3 { font-size: 0.88rem; margin-top: 10px; }
