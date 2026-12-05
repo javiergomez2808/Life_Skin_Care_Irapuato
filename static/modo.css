@@ -119,6 +119,11 @@
   box-shadow: 0 8px 18px rgba(47, 27, 21, 0.3);
 }
 
+/* Viene vacío en la página (solo aparta su lugar) hasta que modo.js le pone el ícono; sin JavaScript no se ve */
+.modo-boton:empty {
+  visibility: hidden;
+}
+
 .modo-boton:hover {
   background: linear-gradient(135deg, #7a5244, #67479a);
 }
@@ -137,5 +142,11 @@
   .modo-boton {
     width: 36px;
     height: 36px;
+  }
+
+  /* Reserva, idioma y modo en un solo renglón: si no caben junto al nombre, el nombre se acomoda en dos líneas
+     (antes el botón de modo caía solo abajo y la barra medía 107 px; así mide 71) */
+  .topbar .nav {
+    flex-wrap: nowrap;
   }
 }

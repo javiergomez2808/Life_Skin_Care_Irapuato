@@ -299,6 +299,13 @@ img { max-width: 100%; display: block; }
   border-color: rgba(185, 225, 239, 0.5);
 }
 
+/* En una sección clara, la letra clara del botón no se veía (1:1): toma el color del texto de la página */
+.section--light .btn--ghost,
+.section--cream .btn--ghost {
+  color: var(--text);
+  border-color: rgba(74, 45, 36, 0.28);
+}
+
 .btn--sm { padding: 10px 12px; }
 
 .card {
@@ -550,6 +557,10 @@ img { max-width: 100%; display: block; }
   background: rgba(255, 255, 255, 0.95);
 }
 
+/* Sobre la tarjeta blanca de reseñas, los puntos blancos no se veían: café translúcido (el activo sigue morado) */
+.carousel--reviews .carousel__dots .dot { background: rgba(74, 45, 36, 0.22); }
+.carousel--reviews .carousel__dots .dot.active { background: var(--purple-500); }
+
 .carousel--reviews .carousel__slide {
   min-height: 260px;
   padding: 36px 52px;
@@ -571,6 +582,9 @@ img { max-width: 100%; display: block; }
 }
 
 @media (max-width: 980px) {
+  /* En tableta los enlaces de texto ya no caben junto al nombre: como en celular, la barra deja Reserva, idioma y
+     modo en un renglón (antes se partía en dos y medía 125 px) */
+  .nav a:not(.btn--sm) { display: none; }
   .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about { grid-template-columns: 1fr; }
   .carousel__slide img { height: 420px; }
@@ -613,7 +627,8 @@ img { max-width: 100%; display: block; }
   /* Reviews */
   .carousel--reviews .carousel__slide {
     min-height: 160px;
-    padding: 22px 24px;
+    /* A los lados, el espacio de las flechas (12 px + 34 px): si no, tapaban el principio del texto */
+    padding: 22px 52px;
   }
   .review-slide p { font-size: 0.96rem; }
   .review-slide h3 { font-size: 0.88rem; margin-top: 10px; }
