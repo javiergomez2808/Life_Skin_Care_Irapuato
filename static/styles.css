@@ -582,6 +582,9 @@ img { max-width: 100%; display: block; }
 }
 
 @media (max-width: 980px) {
+  /* En tableta los enlaces de texto ya no caben junto al nombre: como en celular, la barra deja Reserva, idioma y
+     modo en un renglón (antes se partía en dos y medía 125 px) */
+  .nav a:not(.btn--sm) { display: none; }
   .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about { grid-template-columns: 1fr; }
   .carousel__slide img { height: 420px; }
