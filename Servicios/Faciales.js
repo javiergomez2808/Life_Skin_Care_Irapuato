@@ -2,9 +2,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const translations = {
     es: {
       htmlLang: "es",
-      title: "Faciales y Estética | Life Skin Care Irapuato",
+      title: "Faciales, Aparatología y Tratamientos Antiaging en Irapuato | Life Skin Care",
       description:
-        "Limpiezas faciales, faciales con aparatología, tratamientos antiaging, para acné, despigmentante e hidratación en Life Skin Care Irapuato.",
+        "Limpiezas faciales, faciales con aparatología, tratamientos antiaging, para acné, despigmentante e hidratación en Life Skin Care Irapuato, Guanajuato. Cuida y transforma tu piel.",
       reserveNav: "Reserva",
       selectEs: "Español",
       heroPill: "Cuidado Facial y Estético",
@@ -152,9 +152,9 @@ document.addEventListener("DOMContentLoaded", () => {
     },
     en: {
       htmlLang: "en",
-      title: "Facials & Aesthetics | Life Skin Care Irapuato",
+      title: "Facials, Device-Assisted and Antiaging Treatments in Irapuato | Life Skin Care",
       description:
-        "Professional facials, device-assisted treatments, antiaging, acne, depigmentation and hydration treatments at Life Skin Care Irapuato.",
+        "Professional facials, device-assisted treatments, antiaging, acne, depigmentation and hydration treatments at Life Skin Care Irapuato, Guanajuato. Care for and transform your skin.",
       reserveNav: "Book",
       selectEs: "Spanish",
       heroPill: "Facial & Aesthetic Care",

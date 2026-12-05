@@ -2,9 +2,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const translations = {
     es: {
       htmlLang: "es",
-      title: "Cursos y Capacitaciones | Life Skin Care Irapuato",
+      title: "Cursos de Masaje y Estética en Irapuato | Life Skin Care",
       description:
-        "Cursos y capacitaciones profesionales en masaje, bienestar y estética en Life Skin Care Irapuato.",
+        "Cursos y talleres profesionales en masaje terapéutico, drenaje linfático, maderoterapia, Lomi Lomi, Ayurveda y más en Life Skin Care Irapuato, Guanajuato. Certifícate con expertos.",
       reserveNav: "Reserva",
       selectEs: "Español",
       heroPill: "Cursos y Capacitaciones",
@@ -170,9 +170,9 @@ document.addEventListener("DOMContentLoaded", () => {
     },
     en: {
       htmlLang: "en",
-      title: "Courses & Training | Life Skin Care Irapuato",
+      title: "Massage and Aesthetics Courses in Irapuato | Life Skin Care",
       description:
-        "Professional courses and workshops in massage, wellness and aesthetics at Life Skin Care Irapuato.",
+        "Professional courses and workshops in therapeutic massage, lymphatic drainage, wood therapy, Lomi Lomi, Ayurveda and more at Life Skin Care Irapuato, Guanajuato. Get certified with experts.",
       reserveNav: "Book",
       selectEs: "Spanish",
       heroPill: "Courses & Training",

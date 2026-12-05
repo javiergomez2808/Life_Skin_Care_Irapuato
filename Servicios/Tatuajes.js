@@ -4,7 +4,7 @@ document.addEventListener("DOMContentLoaded", () => {
       htmlLang: "es",
       title: "Eliminación de Tatuajes en Irapuato | Life Skin Care",
       description:
-        "Eliminación de tatuajes con tecnología láser avanzada en Life Skin Care Irapuato. Procedimiento seguro, progresivo y mínimamente invasivo.",
+        "Eliminación de tatuajes con tecnología láser avanzada en Life Skin Care Irapuato, Guanajuato. Procedimiento seguro, progresivo y mínimamente invasivo para recuperar la naturalidad de tu piel.",
       reserveNav: "Reserva",
       selectEs: "Español",
       heroPill: "Tecnología Láser Avanzada",
@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded", () => {
       htmlLang: "en",
       title: "Tattoo Removal in Irapuato | Life Skin Care",
       description:
-        "Tattoo removal with advanced laser technology at Life Skin Care Irapuato. Safe, progressive and minimally invasive procedure.",
+        "Tattoo removal with advanced laser technology at Life Skin Care Irapuato, Guanajuato. A safe, progressive and minimally invasive procedure to restore your skin's natural look.",
       reserveNav: "Book",
       selectEs: "Spanish",
       heroPill: "Advanced Laser Technology",

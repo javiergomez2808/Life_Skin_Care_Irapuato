@@ -2,9 +2,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const translations = {
     es: {
       htmlLang: "es",
-      title: "Tratamientos Corporales | Life Skin Care Irapuato",
+      title: "Tratamientos Corporales Reductivos y Anticelulíticos en Irapuato | Life Skin Care",
       description:
-        "Tratamientos corporales reductivos, HIFEM, anticelulíticos y postquirúrgicos en Life Skin Care Irapuato.",
+        "Tratamientos corporales reductivos, HIFEM, anticelulíticos y postquirúrgicos en Life Skin Care Irapuato, Guanajuato. Moldea tu figura y recupera la confianza en tu cuerpo.",
       reserveNav: "Reserva",
       selectEs: "Español",
       heroPill: "Bienestar corporal",
@@ -126,9 +126,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
     en: {
       htmlLang: "en",
-      title: "Body Treatments | Life Skin Care Irapuato",
+      title: "Body Contouring and Anti-Cellulite Treatments in Irapuato | Life Skin Care",
       description:
-        "Body contouring, HIFEM, anti-cellulite and post-surgical treatments at Life Skin Care Irapuato.",
+        "Body contouring, HIFEM, anti-cellulite and post-surgical treatments at Life Skin Care Irapuato, Guanajuato. Shape your figure and regain confidence in your body.",
       reserveNav: "Book",
       selectEs: "Spanish",
       heroPill: "Body Wellness",

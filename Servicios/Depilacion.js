@@ -2,9 +2,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const translations = {
     es: {
       htmlLang: "es",
-      title: "Depilación y Estética | Life Skin Care Irapuato",
+      title: "Depilación Láser y Tecnología Estética en Irapuato | Life Skin Care",
       description:
-        "Depilación láser Soprano Titanium en Life Skin Care Irapuato. Tecnología avanzada, resultados visibles y duraderos para tu piel.",
+        "Depilación láser Soprano Titanium en Life Skin Care Irapuato, Guanajuato. Tecnología avanzada, resultados visibles y duraderos para tu piel.",
       reserveNav: "Reserva",
       selectEs: "Español",
       heroPill: "Estética Avanzada",
@@ -52,9 +52,9 @@ document.addEventListener("DOMContentLoaded", () => {
     },
     en: {
       htmlLang: "en",
-      title: "Hair Removal & Aesthetics | Life Skin Care Irapuato",
+      title: "Laser Hair Removal and Aesthetic Technology in Irapuato | Life Skin Care",
       description:
-        "Soprano Titanium laser hair removal at Life Skin Care Irapuato. Advanced technology with visible and long-lasting results.",
+        "Soprano Titanium laser hair removal at Life Skin Care Irapuato, Guanajuato. Advanced technology with visible and long-lasting results for your skin.",
       reserveNav: "Book",
       selectEs: "Spanish",
       heroPill: "Advanced Aesthetics",
