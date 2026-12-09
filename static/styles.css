@@ -791,7 +791,7 @@ body.promo-open { overflow: hidden; }
   border-radius: 0;
 }
 
-/* Reserva en línea (reservas.angelgomezp.dev/lifeskin): el botón de cada tratamiento y el del recuadro de contacto */
+/* Reserva en línea (reservas.lifeskincareirapuato.com/lifeskin): el botón de cada tratamiento y el del recuadro de contacto */
 .service-card__reserva { padding: 0 14px 14px; }
 .service-card__reserva .btn { width: 100%; }
 .contact__reserva { width: 100%; margin-bottom: 6px; }

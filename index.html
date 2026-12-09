@@ -62,7 +62,7 @@
         <a href="#about">Acerca de Nosotros</a>
         <a href="#reviews">Reseñas</a>
         <a href="#cursos">Cursos</a>
-        <a href="https://reservas.angelgomezp.dev/lifeskin" class="btn btn--sm" data-reserva>Reserva</a>
+        <a href="https://reservas.lifeskincareirapuato.com/lifeskin" class="btn btn--sm" data-reserva>Reserva</a>
         <label class="sr-only" for="language-select">Selector de idioma</label>
         <select id="language-select" class="language-select" aria-label="Selector de idioma">
           <option value="es" selected>Español</option>
@@ -128,7 +128,7 @@
         </p>
 
         <div class="hero__actions">
-          <a class="btn" href="https://reservas.angelgomezp.dev/lifeskin" data-reserva>Reserva con nosotros</a>
+          <a class="btn" href="https://reservas.lifeskincareirapuato.com/lifeskin" data-reserva>Reserva con nosotros</a>
           <a class="btn btn--ghost" href="#services">Explora nuestros Servicios</a>
         </div>
 
@@ -350,7 +350,7 @@
           </div>
 
           <div class="card contact__card">
-            <a class="btn contact__reserva" href="https://reservas.angelgomezp.dev/lifeskin" data-reserva-texto>Reservar en línea</a>
+            <a class="btn contact__reserva" href="https://reservas.lifeskincareirapuato.com/lifeskin" data-reserva-texto>Reservar en línea</a>
             <div class="contact__line">
             </div>
 
@@ -492,7 +492,7 @@
         const promos = datos && datos.activo && Array.isArray(datos.promociones) ? datos.promociones.slice(0, 4) : [];
         if (!promos.length) return false;
         // Al tocar una: la reserva en línea (la misma del botón «Reserva») o WhatsApp con el mensaje escrito
-        const reserva = (document.querySelector('a[data-reserva]') || {}).href || 'https://reservas.angelgomezp.dev/lifeskin';
+        const reserva = (document.querySelector('a[data-reserva]') || {}).href || 'https://reservas.lifeskincareirapuato.com/lifeskin';
         const whatsapp = String(datos.whatsapp || '').replace(/\D/g, '');
         const grid = popup.querySelector('[data-promos]');
         grid.classList.toggle('promo-popup__grid--una', promos.length === 1);
