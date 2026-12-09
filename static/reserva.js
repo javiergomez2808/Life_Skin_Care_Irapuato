@@ -1,5 +1,5 @@
 // Reserva en línea: el texto de los botones «Reservar en línea» (data-reserva-texto) en el idioma elegido.
-// Los enlaces llevan a https://reservas.angelgomezp.dev/lifeskin; los de cada tratamiento, con ?servicio=<clave>.
+// Los enlaces llevan a https://reservas.lifeskincareirapuato.com/lifeskin; los de cada tratamiento, con ?servicio=<clave>.
 (function () {
   var TEXTOS = { es: "Reservar en línea", en: "Book online" };
   var selector = document.getElementById("language-select");

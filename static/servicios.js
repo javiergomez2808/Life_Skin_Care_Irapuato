@@ -11,7 +11,7 @@
 (function () {
   var SUPABASE_URL = "https://bedqyqlsyfjfsfkzstpa.supabase.co";
   var SUPABASE_LLAVE = "sb_publishable_oOvzM7VYhoJc4hn7LArzrw_In2d0ZOE";
-  var RESERVA = "https://reservas.angelgomezp.dev/lifeskin";
+  var RESERVA = "https://reservas.lifeskincareirapuato.com/lifeskin";
   // Los que ya tienen su tarjeta en alguna página: nunca se agregan como nuevos
   var CON_TARJETA = [
     "relajante", "descontracturante", "shiatsu", "tuina", "tailandes", "lomi", "piedras", "terapeutico", "deportivo",
