@@ -105,6 +105,15 @@ img { max-width: 100%; display: block; }
 }
 
 .muted { color: var(--muted); }
+
+.enlace {
+  color: var(--brown-700);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.enlace:hover { color: var(--purple-500); }
 .small { font-size: 0.92rem; }
 
 .topbar {
@@ -343,10 +352,11 @@ img { max-width: 100%; display: block; }
   box-shadow: 0 18px 30px rgba(63, 43, 35, 0.18);
 }
 
+/* La foto entera (16:9, como las imágenes): antes se recortaba y se cortaban los textos que traen las fotos */
 .service-card__media {
-  min-height: 145px;
+  aspect-ratio: 1100 / 618;
   border-radius: 14px;
-  border: 1px dashed rgba(127, 91, 178, 0.42);
+  border: 1px solid rgba(127, 91, 178, 0.2);
   background-color: rgba(185, 225, 239, 0.36);
   background-size: cover;
   background-position: center;
@@ -501,6 +511,10 @@ img { max-width: 100%; display: block; }
   aspect-ratio: 1366 / 1536;
 }
 
+.carousel__track {
+  touch-action: pan-y;
+}
+
 .carousel--hero .carousel__track,
 .carousel--hero .carousel__slide {
   height: 100%;
@@ -616,7 +630,6 @@ img { max-width: 100%; display: block; }
 
   /* Services grid */
   .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .service-card__media { min-height: 110px; }
   .service-card h3 { font-size: 0.9rem; }
 
   /* Carousels */
@@ -640,7 +653,40 @@ img { max-width: 100%; display: block; }
 
 @media (max-width: 400px) {
   .services-grid { grid-template-columns: 1fr; }
-  .hero__stats { flex-direction: column; align-items: flex-start; }
+  /* Las tres cifras en un renglón (antes iban una debajo de otra y dejaban mucho espacio vacío) */
+  .hero__stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; }
+  .stat { padding: 9px 10px; }
+  .stat__label { font-size: 0.8rem; }
+}
+
+/* Inicio en computadora: la portada (título y carrusel) y la presentación (texto, botones y cifras) son dos secciones;
+   aquí se juntan en una sola banda café con el texto a la izquierda y el carrusel a la derecha, para que el botón de
+   reservar se vea sin bajar. En celular y tableta todo queda como antes (una sección debajo de la otra). */
+@media (min-width: 1024px) {
+  .inicio {
+    display: grid;
+    grid-template-columns: minmax(20px, 1fr) minmax(0, 560px) minmax(0, 480px) minmax(20px, 1fr);
+    grid-template-rows: 1fr auto auto auto auto 1fr;
+    column-gap: 56px;
+    row-gap: 18px;
+    padding: 48px 0 56px;
+    background:
+      radial-gradient(700px 320px at 12% 10%, rgba(126, 198, 221, 0.12), transparent 60%),
+      linear-gradient(180deg, rgba(107, 67, 54, 0.96), rgba(74, 45, 36, 0.98));
+    border-bottom: 1px solid rgba(255, 253, 249, 0.12);
+  }
+  .inicio > .hero,
+  .inicio > .hero > .container,
+  .inicio > .intro,
+  .inicio .intro__content {
+    display: contents;
+  }
+  .inicio .hero .section__head { grid-column: 2; grid-row: 2; margin: 0; }
+  .inicio .lead { grid-column: 2; grid-row: 3; color: #f6e9e2; }
+  .inicio .hero__actions { grid-column: 2; grid-row: 4; }
+  .inicio .hero__stats { grid-column: 2; grid-row: 5; }
+  .inicio .carousel--hero { grid-column: 3; grid-row: 1 / -1; align-self: center; }
+  .inicio .section--light .btn--ghost { color: #f9ece5; border-color: rgba(185, 225, 239, 0.5); }
 }
 
 @media (prefers-reduced-motion: reduce) {
