@@ -2,9 +2,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const translations = {
     es: {
       htmlLang: "es",
-      title: "Otros Servicios Estéticos | Life Skin Care Irapuato",
+      title: "Otros Servicios Estéticos en Irapuato | Life Skin Care",
       description:
-        "Tratamientos antiaging y eliminación de verrugas con Plamapen en Life Skin Care Irapuato.",
+        "Tratamientos antiaging y eliminación de verrugas con Plamapen en Life Skin Care Irapuato, Guanajuato. Tecnología avanzada para el cuidado estético de tu piel.",
       reserveNav: "Reserva",
       selectEs: "Español",
       heroPill: "Cuidado Estético Avanzado",
@@ -45,9 +45,9 @@ document.addEventListener("DOMContentLoaded", () => {
     },
     en: {
       htmlLang: "en",
-      title: "Other Aesthetic Services | Life Skin Care Irapuato",
+      title: "Other Aesthetic Services in Irapuato | Life Skin Care",
       description:
-        "Antiaging treatments and wart removal with Plamapen at Life Skin Care Irapuato.",
+        "Antiaging treatments and wart removal with Plamapen at Life Skin Care Irapuato, Guanajuato. Advanced technology for the aesthetic care of your skin.",
       reserveNav: "Book",
       selectEs: "Spanish",
       heroPill: "Advanced Aesthetic Care",

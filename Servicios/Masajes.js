@@ -2,9 +2,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const translations = {
     es: {
       htmlLang: "es",
-      title: "Masajes | Life Skin Care Irapuato",
+      title: "Masajes Terapéuticos y Relajantes en Irapuato | Life Skin Care",
       description:
-        "Masajes relajantes, terapéuticos y especializados en Life Skin Care Irapuato.",
+        "Masajes relajantes, terapéuticos, deportivos, Shiatsu, Lomi Lomi, piedras calientes y más en Life Skin Care Irapuato, Guanajuato. Especialistas en bienestar corporal. ¡Reserva tu cita hoy!",
       reserveNav: "Reserva",
       selectEs: "Español",
       heroPill: "Bienestar corporal",
@@ -246,9 +246,9 @@ document.addEventListener("DOMContentLoaded", () => {
     },
     en: {
       htmlLang: "en",
-      title: "Massages | Life Skin Care Irapuato",
+      title: "Therapeutic and Relaxing Massages in Irapuato | Life Skin Care",
       description:
-        "Relaxing, therapeutic and specialized massages at Life Skin Care Irapuato.",
+        "Relaxing, therapeutic and sports massages, Shiatsu, Lomi Lomi, hot stones and more at Life Skin Care Irapuato, Guanajuato. Body wellness specialists. Book your appointment today!",
       reserveNav: "Book",
       selectEs: "Spanish",
       heroPill: "Body Wellness",
