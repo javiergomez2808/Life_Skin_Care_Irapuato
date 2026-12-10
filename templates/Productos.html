@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" type="image/jpeg" href="../images/life_skin_care_color.jpg" />
+  <link rel="icon" type="image/jpeg" href="../images/icono.jpg" />
   <title>Nuestros Productos | Life Skin Care Irapuato</title>
   <meta name="description" content="Productos profesionales para el cuidado de la piel utilizados y recomendados en Life Skin Care Irapuato. Fórmulas respetuosas con tu piel. Pregunta por disponibilidad." />
   <meta name="robots" content="index, follow" />
@@ -21,6 +21,10 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.lifeskincareirapuato.com/images/og-image.jpg" />
   <link rel="stylesheet" href="../static/styles.css" />
+  <link rel="stylesheet" href="../static/modo.css" />
+  <!-- Modo claro u oscuro antes de pintar (sin parpadeo) -->
+  <script src="../static/modo.js"></script>
+  <script src="./Productos.js" defer></script>
 </head>
 
 <body>
@@ -35,7 +39,13 @@
         <a href="../index.html#services">Servicios</a>
         <a href="../index.html#about">Acerca de Nosotros</a>
         <a href="../index.html#cursos">Cursos</a>
-        <a href="../index.html#contact" class="btn btn--sm">Reserva</a>
+        <a href="https://reservas.lifeskincareirapuato.com/lifeskin" class="btn btn--sm" data-reserva>Reserva</a>
+        <label class="sr-only" for="language-select">Selector de idioma</label>
+        <select id="language-select" class="language-select" aria-label="Selector de idioma">
+          <option value="es" selected>Español</option>
+          <option value="en">English</option>
+        </select>
+        <button type="button" class="modo-boton" data-modo-boton></button>
       </nav>
     </div>
   </header>
@@ -45,24 +55,24 @@
     <section class="section section--light" style="min-height: 60vh;">
       <div class="container">
         <div class="section__head">
-          <h1 style="margin: 0 0 10px; font-size: clamp(1.7rem, 1.15rem + 1.1vw, 2.35rem);">Nuestros Productos</h1>
-          <p class="muted">Productos profesionales para el cuidado de tu piel, seleccionados por nuestras especialistas.</p>
+          <h1 style="margin: 0 0 10px; font-size: clamp(1.7rem, 1.15rem + 1.1vw, 2.35rem);" data-t="titulo">Nuestros Productos</h1>
+          <p class="muted" data-t="subtitulo">Productos profesionales para el cuidado de tu piel, seleccionados por nuestras especialistas.</p>
         </div>
 
         <div style="max-width: 720px; margin: 0 auto;">
           <div style="width: min(420px, 100%); margin: 0 auto 24px; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-soft);">
-            <img src="../images/Carrusel_inicio/Nuestros_productos.jpg" alt="Productos de cuidado de la piel de Life Skin Care Irapuato" style="width: 100%; height: auto; display: block;" />
+            <img src="../images/Carrusel_inicio/Nuestros_productos.jpg" srcset="../images/Carrusel_inicio/Nuestros_productos-600.jpg 600w, ../images/Carrusel_inicio/Nuestros_productos.jpg 1100w" sizes="(min-width: 460px) 420px, calc(100vw - 40px)" width="1100" height="1237" alt="Productos de cuidado de la piel de Life Skin Care Irapuato" data-t-alt="imagen" style="width: 100%; height: auto; display: block;" />
           </div>
 
           <div class="card" style="padding: 24px 26px; text-align: center;">
-            <p style="margin: 0 0 8px;">
+            <p style="margin: 0 0 8px;" data-t="texto">
               En Life Skin Care utilizamos y ofrecemos productos con fórmulas respetuosas con la piel,
               libres de irritantes agresivos siempre que sea posible.
             </p>
-            <p class="muted" style="margin: 0 0 18px;">
+            <p class="muted" style="margin: 0 0 18px;" data-t="pregunta">
               Pregunta por disponibilidad, precios y recomendaciones personalizadas para tu tipo de piel.
             </p>
-            <a class="btn" href="https://wa.me/524621059586?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20sus%20productos" target="_blank" rel="noopener">
+            <a class="btn" href="https://wa.me/524621059586?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20sus%20productos" target="_blank" rel="noopener" data-whatsapp>
               Pregunta por WhatsApp
             </a>
           </div>
@@ -74,11 +84,11 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container footer__inner">
-      <p>© <span id="year"></span> Life Skin Care Irapuato. Todos los derechos reservados.</p>
+      <p>© <span id="year"></span> Life Skin Care Irapuato. <span data-t="derechos">Todos los derechos reservados.</span></p>
       <div class="footer__links">
-        <a href="../index.html#services">Servicios</a>
-        <a href="../index.html#contact">Reserva</a>
-        <a href="../aviso-de-privacidad.html">Aviso de privacidad</a>
+        <a href="../index.html#services" data-t="servicios">Servicios</a>
+        <a href="../index.html#contact" data-t="reserva">Reserva</a>
+        <a href="../aviso-de-privacidad.html" data-t="aviso">Aviso de privacidad</a>
       </div>
     </div>
   </footer>

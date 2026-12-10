@@ -52,6 +52,27 @@
   background: #2b1f1b;
 }
 
+/* Flechas y puntos de las reseñas: eran café sobre la tarjeta café y casi no se veían */
+[data-modo="oscuro"] .carousel--reviews .carousel__btn {
+  background: rgba(255, 245, 238, 0.16);
+}
+
+[data-modo="oscuro"] .carousel--reviews .carousel__btn:hover {
+  background: rgba(127, 91, 178, 0.84);
+}
+
+[data-modo="oscuro"] .carousel--reviews .carousel__dots .dot {
+  background: rgba(255, 245, 238, 0.32);
+}
+
+[data-modo="oscuro"] .carousel--reviews .carousel__dots .dot.active {
+  background: var(--purple-500);
+}
+
+[data-modo="oscuro"] .enlace {
+  color: #f0d9cf;
+}
+
 [data-modo="oscuro"] .service-card__media span {
   background: rgba(0, 0, 0, 0.4);
   color: #ead6cc;

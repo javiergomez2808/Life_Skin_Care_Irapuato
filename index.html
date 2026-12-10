@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" type="image/jpeg" href="./images/life_skin_care_color.jpg" />
+  <link rel="icon" type="image/jpeg" href="./images/icono.jpg" />
   <title>Life Skin Care Irapuato | Spa, Masajes y Tratamientos Estéticos en Irapuato, Gto.</title>
   <meta name="description" content="Spa y centro de bienestar en Irapuato, Guanajuato. Masajes relajantes y terapéuticos, limpiezas faciales, tratamientos corporales reductivos, depilación láser y cursos profesionales. ¡Reserva hoy!" />
   <meta name="keywords" content="spa Irapuato, masajes Irapuato, faciales Irapuato, depilación láser Irapuato, tratamientos corporales Irapuato, Life Skin Care" />
@@ -45,6 +45,7 @@
   <link rel="stylesheet" href="./static/modo.css" />
   <!-- Modo claro u oscuro antes de pintar (sin parpadeo) -->
   <script src="./static/modo.js"></script>
+  <script src="./static/fondos.js" defer></script>
   <script src="./index.js" defer></script>
   <script src="./static/reserva.js" defer></script>
 </head>
@@ -75,6 +76,7 @@
 
        <!-- Carrusel Inicio -->
   <main id="home">
+    <div class="inicio">
     <section class="hero hero--gallery section--dark">
       <div class="container">
         <div class="section__head section__head--left">
@@ -86,22 +88,22 @@
           <div class="carousel__track">
             <div class="carousel__slide">
              <a href="./Servicios/Faciales.html"> 
-              <img src="./images/Carrusel_inicio/Aparatologia.jpg" fetchpriority="high" alt="Area de aparatologia" width="1100" height="1237" />
+              <img src="./images/Carrusel_inicio/Aparatologia.jpg" srcset="./images/Carrusel_inicio/Aparatologia-600.jpg 600w, ./images/Carrusel_inicio/Aparatologia.jpg 1100w" sizes="(min-width: 1024px) 480px, calc(100vw - 40px)" fetchpriority="high" alt="Area de aparatologia" width="1100" height="1237" />
             </a>
             </div>
             <div class="carousel__slide">
               <a href="./Servicios/Faciales.html">
-                <img src="./images/Carrusel_inicio/Faciales.jpg" alt="Cabina de tratamientos faciales" width="1100" height="1237" />
+                <img src="./images/Carrusel_inicio/Faciales.jpg" srcset="./images/Carrusel_inicio/Faciales-600.jpg 600w, ./images/Carrusel_inicio/Faciales.jpg 1100w" sizes="(min-width: 1024px) 480px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Cabina de tratamientos faciales" width="1100" height="1237" />
             </a>
               </div>
             <div class="carousel__slide">
              <a href="./Servicios/Masajes.html">
-               <img src="./images/Carrusel_inicio/Masaje_relajante.jpg" alt="Espacio de masaje relajante" width="1100" height="1237" />
+               <img src="./images/Carrusel_inicio/Masaje_relajante.jpg" srcset="./images/Carrusel_inicio/Masaje_relajante-600.jpg 600w, ./images/Carrusel_inicio/Masaje_relajante.jpg 1100w" sizes="(min-width: 1024px) 480px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Espacio de masaje relajante" width="1100" height="1237" />
             </a>
               </div>
             <div class="carousel__slide">
             <a href="./templates/Productos.html"  >
-            <img src="./images/Carrusel_inicio/Nuestros_productos.jpg" alt="Productos de spa" width="1100" height="1237" />
+            <img src="./images/Carrusel_inicio/Nuestros_productos.jpg" srcset="./images/Carrusel_inicio/Nuestros_productos-600.jpg 600w, ./images/Carrusel_inicio/Nuestros_productos.jpg 1100w" sizes="(min-width: 1024px) 480px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Productos de spa" width="1100" height="1237" />
             </a>
             </div>
           </div>
@@ -149,6 +151,8 @@
       </div>
     </section>
 
+    </div>
+
      <!-- Servicios -->
     <section id="services" class="section section--cream">
       <div class="container">
@@ -159,27 +163,27 @@
 
         <div class="services-grid">
           <a class="service-card reveal" href="./Servicios/Masajes.html">
-            <div class="service-card__media" style="background-image: url('./images/Masajes/Relajante.jpg');"></div>
+            <div class="service-card__media" data-fondo="./images/Masajes/Relajante.jpg"></div>
             <h3>Masajes</h3>
           </a>
           <a class="service-card reveal" href="./Servicios/Corporales.html">
-            <div class="service-card__media" style="background-image: url('./images/Corporales/Reductivo.jpg');"></div>
+            <div class="service-card__media" data-fondo="./images/Corporales/Reductivo.jpg"></div>
             <h3>Corporales</h3>
           </a>
           <a class="service-card reveal" href="./Servicios/Faciales.html">
-            <div class="service-card__media" style="background-image: url('./images/Faciales/Aparatos.jpg');"></div>
+            <div class="service-card__media" data-fondo="./images/Faciales/Aparatos.jpg"></div>
             <h3>Faciales</h3>
           </a>
           <a class="service-card reveal" href="./Servicios/Depilacion.html">
-            <div class="service-card__media" style="background-image: url('./images/Depilacion/Depilacion.jpg');"></div>
+            <div class="service-card__media" data-fondo="./images/Depilacion/Depilacion.jpg"></div>
             <h3>Depilación Láser Soprano Titanium</h3>
           </a>
           <a class="service-card reveal" href="./Servicios/OtrosServicios.html">
-            <div class="service-card__media" style="background-image: url('./images/Otros_Servicios/Verrugas.jpg');"></div>
+            <div class="service-card__media" data-fondo="./images/Otros_Servicios/Verrugas.jpg"></div>
             <h3>Otros Servicios</h3>
           </a>
           <a class="service-card reveal" href="./Servicios/Tatuajes.html">
-            <div class="service-card__media" style="background-image: url('./images/Depilacion/Tatuajes.jpg');"></div>
+            <div class="service-card__media" data-fondo="./images/Depilacion/Tatuajes.jpg"></div>
             <h3>Eliminación de Tatuajes</h3>
           </a>
         </div>
@@ -204,12 +208,12 @@
           <div class="carousel__track">
             <div class="carousel__slide">
               <a href="./Servicios/Cursos.html">
-                <img src="./images/Cursos/Curso_1.jpeg" loading="lazy" decoding="async" alt="Clase de masajes: viernes de 3 a 4 pm, $120 por sesión, sin experiencia previa" width="1089" height="1600" />
+                <img src="./images/Cursos/Curso_1.jpeg" srcset="./images/Cursos/Curso_1-600.jpeg 600w, ./images/Cursos/Curso_1.jpeg 1100w" sizes="(min-width: 981px) 420px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Clase de masajes: viernes de 3 a 4 pm, $120 por sesión, sin experiencia previa" width="1089" height="1600" />
               </a>
             </div>
             <div class="carousel__slide">
               <a href="./Servicios/Cursos.html">
-                <img src="./images/Cursos/Masaje_Profesional.jpeg" loading="lazy" decoding="async" alt="Curso de Masaje Profesional con certificación: moxibución, ventosas, vendaje neuromuscular, masaje visceral, drenaje linfático y masaje craneal" width="1138" height="1280" />
+                <img src="./images/Cursos/Masaje_Profesional.jpeg" srcset="./images/Cursos/Masaje_Profesional-600.jpeg 600w, ./images/Cursos/Masaje_Profesional.jpeg 1100w" sizes="(min-width: 981px) 420px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Curso de Masaje Profesional con certificación: moxibución, ventosas, vendaje neuromuscular, masaje visceral, drenaje linfático y masaje craneal" width="1138" height="1280" />
               </a>
             </div>
           </div>
@@ -244,8 +248,7 @@
             <div class="highlight">
               <h3>Limpieza + Productos Amigables</h3>
               <p>Fórmulas respetuosas con la piel, libres de irritantes agresivos siempre que sea posible.</p>
-              <a href="./templates/Productos.html">Nuestros productos</a>
-              <p></p>
+              <a class="enlace" href="./templates/Productos.html">Nuestros productos</a>
             </div>
             <div class="highlight">
               <h3>Espacios Relajantes</h3>
@@ -427,10 +430,21 @@
           updateCarousel();
         };
 
+        // Avanza solo cada 5 s, salvo si la persona pidió menos movimiento (ajuste del celular o la computadora), si la
+        // pestaña no se ve o mientras tiene el ratón o el foco encima (para leer con calma)
+        const sinMovimiento = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        let encima = false;
+        const stopAutoplay = () => clearInterval(autoplayId);
         const startAutoplay = () => {
-          clearInterval(autoplayId);
+          stopAutoplay();
+          if (sinMovimiento || encima || document.hidden || slides.length < 2) return;
           autoplayId = setInterval(nextSlide, autoplayDelay);
         };
+        document.addEventListener('visibilitychange', startAutoplay);
+        carousel.addEventListener('mouseenter', () => { encima = true; stopAutoplay(); });
+        carousel.addEventListener('mouseleave', () => { encima = false; startAutoplay(); });
+        carousel.addEventListener('focusin', () => { encima = true; stopAutoplay(); });
+        carousel.addEventListener('focusout', () => { encima = false; startAutoplay(); });
 
         if (nextBtn) {
           nextBtn.addEventListener('click', () => {
@@ -454,9 +468,42 @@
           });
         });
 
+        // Deslizar con el dedo a la izquierda o a la derecha (el desplazamiento vertical sigue siendo de la página)
+        let toqueX = null;
+        let toqueY = null;
+        track.addEventListener('touchstart', (e) => {
+          toqueX = e.touches[0].clientX;
+          toqueY = e.touches[0].clientY;
+        }, { passive: true });
+        track.addEventListener('touchend', (e) => {
+          if (toqueX === null) return;
+          const dx = e.changedTouches[0].clientX - toqueX;
+          const dy = e.changedTouches[0].clientY - toqueY;
+          toqueX = null;
+          if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy)) return;
+          if (dx < 0) nextSlide();
+          else prevSlide();
+          startAutoplay();
+        }, { passive: true });
+
         updateCarousel();
-        if (slides.length > 1) startAutoplay();
+        startAutoplay();
       });
+
+      // Las fotos de los carruseles que no se ven al abrir (las siguientes de la portada y las de los cursos) se piden
+      // cuando la página terminó de cargar y el carrusel está cerca de la pantalla: así la primera foto llega antes
+      const cargarFotos = (carousel) => carousel.querySelectorAll('img[loading="lazy"]').forEach((img) => { img.loading = 'eager'; });
+      const alCargar = () => {
+        if (!('IntersectionObserver' in window)) return carousels.forEach(cargarFotos);
+        const cerca = new IntersectionObserver((entradas) => entradas.forEach((e) => {
+          if (!e.isIntersecting) return;
+          cerca.unobserve(e.target);
+          cargarFotos(e.target);
+        }), { rootMargin: '300px 0px' });
+        carousels.forEach((c) => cerca.observe(c));
+      };
+      if (document.readyState === 'complete') alCargar();
+      else window.addEventListener('load', alCargar);
 
       const revealItems = Array.from(document.querySelectorAll('.reveal'));
       if ('IntersectionObserver' in window) {
@@ -513,27 +560,43 @@
           img.width = p.ancho;
           img.height = p.alto;
           img.decoding = 'async';
+          img.loading = 'lazy'; // no se pide mientras el pop-up está oculto (ver abajo: se pide al terminar de cargar)
           a.appendChild(img);
           return a;
         }));
         return true;
       }
 
-      // Popup de promociones (aparece a los 5 segundos, si hay promociones vigentes)
+      // Popup de promociones (aparece a los 5 segundos, si hay promociones vigentes). Sale una vez por visita: si ya
+      // salió en esta pestaña, al volver al inicio ya no se repite.
       const promoPopup = document.getElementById('promoPopup');
-      if (promoPopup) {
+      const CLAVE_PROMOS = 'promosVistas';
+      const yaSalio = () => { try { return sessionStorage.getItem(CLAVE_PROMOS) === '1'; } catch { return false; } };
+      if (promoPopup && !yaSalio()) {
+        let antes = null; // lo que tenía el foco: ahí regresa al cerrar
         const openPopup = () => {
+          antes = document.activeElement;
           promoPopup.hidden = false;
           document.body.classList.add('promo-open');
+          promoPopup.querySelector('.promo-popup__close')?.focus();
+          try { sessionStorage.setItem(CLAVE_PROMOS, '1'); } catch { /* sin almacenamiento: puede volver a salir */ }
         };
         const closePopup = () => {
           promoPopup.hidden = true;
           document.body.classList.remove('promo-open');
+          if (antes && typeof antes.focus === 'function') antes.focus();
         };
 
         // Las promociones las decide la dueña en la app; si no hay o no responde, el pop-up no aparece
         cargarPromociones(promoPopup)
-          .then((hay) => { if (hay) setTimeout(openPopup, 5000); })
+          .then((hay) => {
+            if (!hay) return;
+            // La foto de la promoción se pide cuando la página ya cargó (antes competía con la primera foto del inicio)
+            const precargar = () => promoPopup.querySelectorAll('img[loading="lazy"]').forEach((img) => { img.loading = 'eager'; });
+            if (document.readyState === 'complete') precargar();
+            else window.addEventListener('load', precargar);
+            setTimeout(openPopup, 5000);
+          })
           .catch(() => {});
 
         promoPopup.querySelectorAll('[data-promo-close]').forEach((el) => {

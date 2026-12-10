@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" type="image/jpeg" href="../images/life_skin_care_color.jpg" />
+  <link rel="icon" type="image/jpeg" href="../images/icono.jpg" />
   <title>Masajes Terapéuticos y Relajantes en Irapuato | Life Skin Care</title>
   <meta name="description" content="Masajes relajantes, terapéuticos, deportivos, Shiatsu, Lomi Lomi, piedras calientes y más en Life Skin Care Irapuato, Guanajuato. Especialistas en bienestar corporal. ¡Reserva tu cita hoy!" />
   <meta name="robots" content="index, follow" />
@@ -24,6 +24,7 @@
   <link rel="stylesheet" href="../static/modo.css" />
   <!-- Modo claro u oscuro antes de pintar (sin parpadeo) -->
   <script src="../static/modo.js"></script>
+  <script src="../static/fondos.js" defer></script>
     <script src="../Servicios/Masajes.js" defer></script>
     <script src="../static/reserva.js" defer></script>
     <script src="../static/servicios.js" data-categorias="Masajes" defer></script>
@@ -88,7 +89,7 @@
           <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="true">
               <div class="service-card__top">
-                <div class="service-card__image" style="background-image: url('../images/Masajes/Relajante.jpg');"></div>
+                <div class="service-card__image" data-fondo="../images/Masajes/Relajante.jpg"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Masaje relajante</span>
                   <h3>Desconecta y recupera el equilibrio</h3>
@@ -122,7 +123,7 @@ El masaje relajante ayuda a liberar tensiones, reducir el estrés y recuperar el
           <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="false">
               <div class="service-card__top">
-                <div class="service-card__image" style="background-image: url('../images/Masajes/Descontracturante.jpg');"></div>
+                <div class="service-card__image" data-fondo="../images/Masajes/Descontracturante.jpg"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Descontracturante</span>
                   <h3>Alivio profundo para zonas tensionadas</h3>
@@ -156,7 +157,7 @@ Este masaje trabaja zonas de mayor rigidez como espalda, cuello y hombros median
           <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="false">
               <div class="service-card__top">
-                <div class="service-card__image" style="background-image: url('../images/Masajes/Shiatsu.jpg');"></div>
+                <div class="service-card__image" data-fondo="../images/Masajes/Shiatsu.jpg"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Shiatsu</span>
                   <h3>Equilibrio y energía a través del tacto</h3>
@@ -190,7 +191,7 @@ Este masaje trabaja zonas de mayor rigidez como espalda, cuello y hombros median
           <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="false">
               <div class="service-card__top">
-                <div class="service-card__image" style="background-image: url('../images/Masajes/Tuina.jpg');"></div>
+                <div class="service-card__image" data-fondo="../images/Masajes/Tuina.jpg"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Tuina</span>
                   <h3>Armonía corporal desde la medicina china</h3>
@@ -224,7 +225,7 @@ El masaje Tuina combina presiones, estiramientos y movilizaciones para estimular
           <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="false">
               <div class="service-card__top">
-                <div class="service-card__image" style="background-image: url('../images/Masajes/Tailandes.jpg');"></div>
+                <div class="service-card__image" data-fondo="../images/Masajes/Tailandes.jpg"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Tailandés</span>
                   <h3>Flexibilidad, energía y movilidad</h3>
@@ -258,7 +259,7 @@ Técnica ancestral que combina estiramientos asistidos, similares al yoga, con p
           <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="false">
               <div class="service-card__top">
-                <div class="service-card__image" style="background-image: url('../images/Masajes/Lomi.jpg');"></div>
+                <div class="service-card__image" data-fondo="../images/Masajes/Lomi.jpg"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Lomi Lomi Nui</span>
                   <h3>La danza sanadora de Hawái</h3>
@@ -292,7 +293,7 @@ Técnica tradicional de Hawái caracterizada por movimientos largos y fluidos qu
           <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="false">
               <div class="service-card__top">
-                <div class="service-card__image" style="background-image: url('../images/Masajes/Piedras.jpg');"></div>
+                <div class="service-card__image" data-fondo="../images/Masajes/Piedras.jpg"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Ritual de piedras calientes</span>
                   <h3>Calor terapéutico y relajación profunda</h3>
@@ -326,7 +327,7 @@ Utiliza 37 piedras volcánicas calientes colocadas en puntos estratégicos del c
           <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="false">
               <div class="service-card__top">
-                <div class="service-card__image" style="background-image: url('../images/Masajes/Terapeutico.jpg');"></div>
+                <div class="service-card__image" data-fondo="../images/Masajes/Terapeutico.jpg"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Terapéutico</span>
                   <h3>Cuidado integral para la recuperación física</h3>
@@ -360,7 +361,7 @@ Combina técnicas profundas para tratar lesiones, contracturas y mejorar la movi
           <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="false">
               <div class="service-card__top">
-                <div class="service-card__image" style="background-image: url('../images/Masajes/Deportivo.jpg');"></div>
+                <div class="service-card__image" data-fondo="../images/Masajes/Deportivo.jpg"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Deportivo</span>
                   <h3>Recuperación avanzada y prevención</h3>
@@ -394,7 +395,7 @@ Masaje especializado para deportistas que puede incluir técnicas como ventosas,
           <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="false">
               <div class="service-card__top">
-                <div class="service-card__image" style="background-image: url('../images/Masajes/Drenaje.jpg');"></div>
+                <div class="service-card__image" data-fondo="../images/Masajes/Drenaje.jpg"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Drenaje linfático</span>
                   <h3>Ligereza y depuración corporal</h3>
@@ -428,7 +429,7 @@ Masaje especializado para deportistas que puede incluir técnicas como ventosas,
            <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="false">
               <div class="service-card__top">
-                <div class="service-card__image" style="background-image: url('../images/Masajes/Ayurveda.jpg');"></div>
+                <div class="service-card__image" data-fondo="../images/Masajes/Ayurveda.jpg"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Ayurveda</span>
                   <h3>Equilibrio integral y renovación</h3>
@@ -462,7 +463,7 @@ Masaje especializado para deportistas que puede incluir técnicas como ventosas,
            <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="false">
               <div class="service-card__top">
-                <div class="service-card__image" style="background-image: url('../images/Masajes/Miyana.jpg');"></div>
+                <div class="service-card__image" data-fondo="../images/Masajes/Miyana.jpg"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Miyana</span>
                   <h3>Bienestar delicado y restaurador</h3>

@@ -67,6 +67,7 @@ const i18n = {
     footer_services: "Servicios",
     footer_book: "Reserva",
     footer_rights: "Todos los derechos reservados.",
+    footer_privacy: "Aviso de privacidad",
     promo_title: "Promociones",
     promo_subtitle: "Aprovecha nuestras promociones. Haz clic para agendar tu cita.",
     promo_close: "Cerrar promociones",
@@ -137,6 +138,7 @@ const i18n = {
     footer_services: "Services",
     footer_book: "Book",
     footer_rights: "All rights reserved.",
+    footer_privacy: "Privacy notice",
     promo_title: "Promotions",
     promo_subtitle: "Take advantage of our promotions. Click to book your appointment.",
     promo_close: "Close promotions",
@@ -224,6 +226,7 @@ function applyLanguage(lang) {
   setText('.footer__links a[href="#services"]', t.footer_services);
   setText('.footer__links a[href="#contact"]', t.footer_book);
   setText("#footer-rights", t.footer_rights);
+  setText('.footer__links a[href$="aviso-de-privacidad.html"]', t.footer_privacy);
 
   setText("#promoPopupTitle", t.promo_title);
   setText(".promo-popup__subtitle", t.promo_subtitle);

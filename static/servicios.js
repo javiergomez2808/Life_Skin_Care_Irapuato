@@ -113,7 +113,10 @@
     if (duracion && lineaDuracion) lineaDuracion.textContent = duracion;
     if (s.foto) {
       var imagen = tarjeta.querySelector(".service-card__image");
-      if (imagen) imagen.style.backgroundImage = 'url("' + urlFoto(s.foto) + '")';
+      if (imagen) {
+        imagen.style.backgroundImage = 'url("' + urlFoto(s.foto) + '")';
+        imagen.removeAttribute("data-fondo"); // la de la app manda: static/fondos.js ya no pone la de la página
+      }
     }
   }
 
