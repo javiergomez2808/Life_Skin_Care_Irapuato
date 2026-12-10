@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/jpeg" href="./images/life_skin_care_color.jpg" />
   <title>Aviso de privacidad | Life Skin Care Irapuato</title>
-  <meta name="description" content="Aviso de privacidad integral de Life Skin Care Irapuato: qué datos personales recabamos, para qué los usamos, con quién los compartimos y cómo ejercer tus derechos ARCO." />
+  <meta name="description" content="Aviso de privacidad integral de Life Skin Care Irapuato: datos personales que se recaban, finalidades, encargados y transferencias, medidas de seguridad y ejercicio de los derechos ARCO." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.lifeskincareirapuato.com/aviso-de-privacidad.html" />
   <meta name="theme-color" content="#4a2d24" />
@@ -29,6 +29,7 @@
     .aviso h2 {
       font-size: clamp(1.15rem, 1rem + 0.4vw, 1.35rem);
       margin: 30px 0 10px;
+      scroll-margin-top: 90px;
     }
 
     .aviso h2:first-child {
@@ -45,9 +46,37 @@
       margin: 0 0 10px;
     }
 
-    .aviso ul {
+    .aviso ul,
+    .aviso ol {
       padding-left: 1.25em;
       margin: 0 0 12px;
+    }
+
+    .aviso ol[type="a"],
+    .aviso ol[type="i"] {
+      padding-left: 1.6em;
+    }
+
+    .aviso__indice {
+      margin: 18px 0 6px;
+      padding: 14px 18px;
+      border: 1px solid rgba(127, 127, 127, 0.3);
+      border-radius: 12px;
+    }
+
+    .aviso__indice p {
+      margin-bottom: 6px;
+    }
+
+    .aviso__indice ol {
+      margin: 0;
+      columns: 2;
+      column-gap: 2.2em;
+    }
+
+    .aviso__indice li {
+      margin: 0 0 4px;
+      break-inside: avoid;
     }
 
     .aviso__fecha {
@@ -57,6 +86,10 @@
     @media (max-width: 600px) {
       .aviso {
         padding: 22px 18px;
+      }
+
+      .aviso__indice ol {
+        columns: 1;
       }
     }
   </style>
@@ -84,169 +117,377 @@
     <section class="section section--light">
       <div class="container">
         <div class="section__head">
-          <h1 style="margin: 0 0 10px; font-size: clamp(1.7rem, 1.15rem + 1.1vw, 2.35rem);">Aviso de privacidad</h1>
-          <p class="muted aviso__fecha">Última actualización: 9 de diciembre de 2026</p>
+          <h1 style="margin: 0 0 10px; font-size: clamp(1.7rem, 1.15rem + 1.1vw, 2.35rem);">Aviso de privacidad integral</h1>
+          <p class="muted aviso__fecha">Última actualización: 10 de diciembre de 2026 · Versión 2026-12-10</p>
         </div>
 
         <article class="card aviso">
-          <h2>1. ¿Quién es responsable de tus datos?</h2>
           <p>
-            <strong>María de los Ángeles Peña Patiño</strong>, que opera comercialmente como
-            <strong>Life Skin Care Irapuato</strong> («nosotros»), con domicilio en Boulevard Manuel Gómez Morín 3631,
-            colonia Las Eras, C.P. 36640, Irapuato, Guanajuato, México, es responsable del tratamiento de tus datos
-            personales.
-          </p>
-          <p>
-            Para cualquier asunto de privacidad, escríbenos a
-            <a href="mailto:lifeskincare@outlook.com">lifeskincare@outlook.com</a> o por WhatsApp al
-            <a href="https://wa.me/524621059586" target="_blank" rel="noopener">462 105 9586</a>.
+            En cumplimiento de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, publicada
+            en el Diario Oficial de la Federación el 20 de marzo de 2025 (la «Ley»), y de las demás disposiciones que
+            resulten aplicables, se pone a su disposición el presente aviso de privacidad integral (el «Aviso»), con el
+            objeto de informarle qué datos personales se recaban, con qué finalidades se tratan, con quién se comparten y
+            cuáles son los mecanismos para ejercer los derechos que la Ley le reconoce.
           </p>
 
-          <h2>2. ¿Qué datos personales recabamos?</h2>
+          <nav class="aviso__indice" aria-label="Contenido del aviso">
+            <p><strong>Contenido</strong></p>
+            <ol>
+              <li><a href="#definiciones">Definiciones</a></li>
+              <li><a href="#responsable">Identidad y domicilio de la Responsable</a></li>
+              <li><a href="#datos">Datos personales que se recaban</a></li>
+              <li><a href="#finalidades">Finalidades del tratamiento</a></li>
+              <li><a href="#consentimiento">Consentimiento</a></li>
+              <li><a href="#seguridad">Ficha clínica y medidas de seguridad</a></li>
+              <li><a href="#transferencias">Encargados y transferencias</a></li>
+              <li><a href="#arco">Derechos ARCO</a></li>
+              <li><a href="#revocacion">Revocación del consentimiento</a></li>
+              <li><a href="#limitacion">Limitación del uso o divulgación</a></li>
+              <li><a href="#tecnologias">Sitio web, reserva en línea y tecnologías de rastreo</a></li>
+              <li><a href="#menores">Personas menores de edad</a></li>
+              <li><a href="#conservacion">Conservación, bloqueo y supresión</a></li>
+              <li><a href="#cambios">Cambios al Aviso</a></li>
+              <li><a href="#autoridad">Autoridad competente</a></li>
+              <li><a href="#aceptacion">Aceptación</a></li>
+            </ol>
+          </nav>
+
+          <h2 id="definiciones">1. Definiciones</h2>
+          <p>Para efectos de este Aviso, los términos siguientes tendrán el significado que se indica, en singular o en plural:</p>
           <ul>
-            <li><strong>Identificación y contacto:</strong> nombre, teléfono o WhatsApp, correo electrónico y, si quieres, tu fecha de nacimiento.</li>
-            <li><strong>Tu historial con nosotros:</strong> citas, tratamientos recibidos, especialista que te atendió, paquetes, compras, pagos, abonos y saldos.</li>
-            <li><strong>Datos fiscales, solo si pides factura:</strong> RFC, nombre o razón social, régimen fiscal, código postal y uso del CFDI.</li>
-            <li><strong>Si tomas un curso:</strong> los datos necesarios para tu inscripción, tus pagos y tu constancia.</li>
+            <li><strong>Responsable:</strong> la persona que decide sobre el tratamiento de sus datos personales, identificada en el apartado 2.</li>
+            <li><strong>Titular o usted:</strong> la persona física a quien corresponden los datos personales; por lo general, la clienta o el cliente, la persona inscrita en un curso o quien reserva una cita.</li>
+            <li><strong>Datos personales:</strong> cualquier información concerniente a una persona física identificada o identificable.</li>
+            <li><strong>Datos personales sensibles:</strong> aquellos que afectan la esfera más íntima de su titular, o cuya utilización indebida pueda dar origen a discriminación o conllevar un riesgo grave para éste, como los relativos a su estado de salud.</li>
+            <li><strong>Tratamiento:</strong> la obtención, uso, registro, organización, conservación, consulta, divulgación, almacenamiento, bloqueo o supresión de datos personales, por cualquier medio.</li>
+            <li><strong>Encargado:</strong> la persona física o moral que trata datos personales por cuenta de la Responsable, conforme a sus instrucciones y sin decidir sobre su uso.</li>
+            <li><strong>Transferencia:</strong> toda comunicación de datos personales a una persona distinta de la Responsable, de su personal o de sus encargados.</li>
+            <li><strong>Plataforma:</strong> el sistema electrónico de agenda y administración que utiliza la Responsable, incluida su página de reserva en línea.</li>
+            <li><strong>Ficha clínica:</strong> el registro que se integra en cada sesión, en el que se anotan los datos de salud y las mediciones necesarias para realizar un tratamiento y dar seguimiento a su evolución.</li>
+            <li><strong>Derechos ARCO:</strong> los derechos de acceso, rectificación, cancelación y oposición previstos en la Ley.</li>
           </ul>
 
-          <h3>Datos personales sensibles</h3>
+          <h2 id="responsable">2. Identidad y domicilio de la Responsable</h2>
           <p>
-            Para saber si un tratamiento es seguro para ti y darle seguimiento, podemos pedirte datos sobre tu salud:
-            antecedentes médicos relevantes, alergias, medicamentos, embarazo o lactancia, cirugías recientes y tu
-            recuperación, tipo y condición de tu piel (fototipo), medidas corporales y notas de cada sesión. Con tu
-            autorización, también podemos tomar fotografías de la zona tratada para comparar tu avance.
+            La responsable del tratamiento de sus datos personales es <strong>María de los Ángeles Peña Patiño</strong>,
+            quien opera comercialmente bajo el nombre <strong>Life Skin Care Irapuato</strong> (indistintamente, la
+            «Responsable» o «Life Skin Care»), con domicilio para oír y recibir notificaciones en Boulevard Manuel Gómez
+            Morín 3631, colonia Las Eras, código postal 36640, Irapuato, Guanajuato, México.
           </p>
           <p>
-            Estos datos son <strong>sensibles</strong>. Solo los tratamos con tu <strong>consentimiento expreso y por
-            escrito</strong> (firma autógrafa, firma electrónica o el medio de autenticación que te indiquemos), que te
-            pediremos antes de tu primera valoración o tratamiento. Los usamos únicamente para las finalidades de este
-            aviso y solo los consulta el personal que te atiende.
-          </p>
-
-          <h2>3. ¿Para qué usamos tus datos?</h2>
-          <h3>Finalidades necesarias para darte el servicio</h3>
-          <ul>
-            <li>Agendar, confirmar, cambiar o cancelar tus citas, y enviarte recordatorios por WhatsApp, mensaje de texto o correo.</li>
-            <li>Valorar si un tratamiento es adecuado para ti y realizarlo de forma segura.</li>
-            <li>Llevar tu ficha de seguimiento (por ejemplo, sesiones de depilación láser, tratamientos corporales o postquirúrgicos) y sugerirte cuándo te toca tu siguiente sesión.</li>
-            <li>Administrar tus paquetes, pagos, abonos y saldos, y emitir tu factura cuando la pidas.</li>
-            <li>Inscribirte a nuestros cursos, darte seguimiento y emitir tu constancia.</li>
-            <li>Atender tus dudas, comentarios, quejas o solicitudes.</li>
-            <li>Cumplir con nuestras obligaciones legales y fiscales.</li>
-          </ul>
-
-          <h3>Finalidades adicionales (puedes negarte)</h3>
-          <ul>
-            <li>Enviarte promociones, descuentos y novedades.</li>
-            <li>Pedirte que califiques tu experiencia o que nos dejes una reseña.</li>
-            <li>Felicitarte en tu cumpleaños.</li>
-            <li>Usar fotografías de tu antes y después en nuestras redes sociales o materiales, <strong>solo</strong> si nos das una autorización específica y por escrito para cada caso.</li>
-          </ul>
-          <p>
-            Negarte a estas finalidades no afecta los servicios que nos pidas. Puedes negarte en cualquier momento:
-            responde <strong>BAJA</strong> a cualquier mensaje de promoción, escríbenos a
-            <a href="mailto:lifeskincare@outlook.com">lifeskincare@outlook.com</a> o avísale a recepción. Si no quieres que
-            usemos tus datos para estos fines desde el principio, indícalo al registrarte.
-          </p>
-
-          <h2>4. ¿Con quién compartimos tus datos?</h2>
-          <p><strong>No vendemos ni rentamos tus datos personales.</strong></p>
-          <p>
-            Nos apoyamos en proveedores que tratan tus datos solo por nuestra cuenta, siguiendo nuestras instrucciones y
-            con obligación de confidencialidad:
+            Las solicitudes y comunicaciones relacionadas con sus datos personales son atendidas directamente por la
+            Responsable, a través de los siguientes medios de contacto:
           </p>
           <ul>
-            <li>La plataforma de agenda y administración que usamos y su servicio de almacenamiento en la nube, cuyos servidores pueden estar fuera de México (por ejemplo, en Estados Unidos).</li>
-            <li>Cloudflare, que publica nuestra página de reserva en línea y comprueba que quien reserva no sea un programa automático.</li>
-            <li>El servicio de correo con el que avisamos a recepción de cada reserva o cancelación en línea.</li>
-            <li>WhatsApp (Meta Platforms), para enviarte confirmaciones, recordatorios y, si lo aceptas, promociones.</li>
-            <li>Procesadores de pago, cuando pagas con tarjeta o en línea.</li>
-            <li>Nuestro contador y el proveedor de facturación electrónica, cuando pides factura.</li>
+            <li>Correo electrónico: <a href="mailto:lifeskincare@outlook.com">lifeskincare@outlook.com</a>.</li>
+            <li>WhatsApp: <a href="https://wa.me/524621059586" target="_blank" rel="noopener">462 105 9586</a>.</li>
+            <li>Por escrito, en el domicilio señalado, en horario de atención al público.</li>
           </ul>
-          <p>
-            Fuera de lo anterior, solo compartimos tus datos sin pedirte permiso en los casos que permite la ley; por
-            ejemplo, cuando lo ordene una autoridad competente o en una emergencia médica en la que tu salud esté en
-            riesgo. Si alguna vez necesitamos compartirlos con alguien más para otro fin, primero te pediremos tu
-            consentimiento.
-          </p>
 
-          <h2>5. Tus derechos ARCO</h2>
-          <p>
-            Tienes derecho a <strong>Acceder</strong> a tus datos, <strong>Rectificarlos</strong> si son inexactos o están
-            incompletos, <strong>Cancelarlos</strong> cuando consideres que no se usan conforme a la ley y
-            <strong>Oponerte</strong> a su uso para fines específicos.
-          </p>
-          <p>Para ejercerlos, envía tu solicitud a <a href="mailto:lifeskincare@outlook.com">lifeskincare@outlook.com</a> o entrégala en recepción, con:</p>
+          <h2 id="datos">3. Datos personales que se recaban</h2>
+          <h3>3.1 Medios de obtención</h3>
+          <p>La Responsable obtiene sus datos personales:</p>
+          <ol type="a">
+            <li>De forma personal, cuando usted los proporciona en recepción o durante su valoración.</li>
+            <li>De forma directa, por medios electrónicos, cuando reserva en línea o se comunica por WhatsApp, por teléfono o por correo electrónico.</li>
+            <li>De forma indirecta, cuando un tercero los proporciona en su nombre; por ejemplo, la persona que le agenda una cita o que le obsequia un certificado de regalo, o su madre, padre o tutor si usted es menor de edad.</li>
+          </ol>
+
+          <h3>3.2 Categorías de datos personales</h3>
           <ul>
-            <li>Tu nombre y un correo o teléfono para responderte.</li>
-            <li>Copia de una identificación oficial vigente; si actúa un representante, también su identificación y el documento que acredite la representación.</li>
-            <li>La descripción clara de los datos y del derecho que quieres ejercer.</li>
-            <li>Si pides una corrección, el dato correcto y, en su caso, el documento que lo respalde.</li>
+            <li><strong>Datos de identificación y contacto:</strong> nombre completo, número de teléfono o de WhatsApp, correo electrónico y, de manera opcional, fecha de nacimiento.</li>
+            <li><strong>Datos sobre la relación comercial:</strong> citas agendadas, atendidas, reagendadas o canceladas; tratamientos recibidos; especialista que le atendió; las indicaciones que usted comparta al reservar; las observaciones de carácter administrativo que registre el personal, y la fecha sugerida para su siguiente sesión.</li>
+            <li><strong>Datos patrimoniales y financieros:</strong> importes y formas de pago (efectivo, tarjeta, transferencia u otras), abonos, saldos y propinas; paquetes de sesiones contratados (sesiones utilizadas, sesiones disponibles y vigencia), y certificados de regalo (folio, valor, vigencia y, en su caso, nombre de la persona a quien se destinan). La Responsable no almacena los números de sus tarjetas bancarias, los cuales son tratados directamente por la institución bancaria o el procesador de pagos que corresponda.</li>
+            <li><strong>Datos fiscales,</strong> únicamente cuando solicite factura: Registro Federal de Contribuyentes (RFC), nombre o razón social, régimen fiscal, código postal del domicilio fiscal y uso del Comprobante Fiscal Digital por Internet (CFDI).</li>
+            <li><strong>Datos académicos,</strong> cuando se inscriba a un curso: los necesarios para su inscripción, el registro de sus pagos y la emisión de su constancia.</li>
+            <li><strong>Datos sobre sus preferencias y consentimientos:</strong> la fecha y la versión del Aviso que aceptó al reservar en línea, su decisión de recibir o no promociones y la fecha en que otorgó su consentimiento para el tratamiento de datos personales sensibles.</li>
+          </ul>
+
+          <h3>3.3 Datos personales sensibles</h3>
+          <p>
+            Para valorar si un tratamiento es adecuado y seguro para usted, realizarlo y dar seguimiento a su evolución, la
+            Responsable recaba los siguientes datos personales sensibles, relativos a su estado de salud:
+          </p>
+          <ul>
+            <li>Antecedentes médicos relevantes, alergias y medicamentos que consume.</li>
+            <li>Embarazo o lactancia.</li>
+            <li>Cirugías recientes y su proceso de recuperación.</li>
+            <li>Tipo y condición de su piel (fototipo).</li>
+            <li>Medidas corporales, como el peso o las medidas de la zona tratada.</li>
+            <li>Observaciones de cada sesión sobre la evolución del tratamiento.</li>
+            <li>Fotografías de la zona tratada, únicamente si usted lo autoriza de manera expresa y por separado.</li>
           </ul>
           <p>
-            Te responderemos en un plazo máximo de <strong>20 días hábiles</strong> a partir de que recibamos tu
-            solicitud completa y, si procede, la haremos efectiva dentro de los <strong>15 días hábiles</strong>
-            siguientes. Estos plazos podrán ampliarse una sola vez por un periodo igual cuando el caso lo justifique; te
-            avisaremos si ocurre. Ejercer tus derechos es gratuito; solo podríamos pedirte cubrir gastos de envío o de
-            copias, si los hubiera.
-          </p>
-          <p>
-            Algunos datos debemos conservarlos por obligación legal (por ejemplo, los fiscales). Si es tu caso, te lo
-            explicaremos en nuestra respuesta.
+            Estos datos se registran en su Ficha clínica y se tratan conforme a los apartados 5 y 6 de este Aviso. No se
+            solicitan datos de salud a través de la página de reserva en línea.
           </p>
 
-          <h2>6. Cómo revocar tu consentimiento</h2>
+          <h3>3.4 Datos personales de terceros</h3>
           <p>
-            Puedes retirar en cualquier momento el consentimiento que nos diste, por los mismos medios del punto 5. Ten
-            en cuenta que, si retiras tu consentimiento para tratar tus datos de salud, es posible que no podamos
-            realizar algunos tratamientos de forma segura.
+            Si usted proporciona datos personales de otra persona (por ejemplo, al reservar una cita a su nombre o al
+            adquirir un certificado de regalo para ella), declara que cuenta con su autorización para hacerlo y que le
+            informará sobre la existencia y el contenido de este Aviso.
           </p>
 
-          <h2>7. Cómo limitar el uso o la divulgación de tus datos</h2>
+          <h2 id="finalidades">4. Finalidades del tratamiento</h2>
+          <h3>4.1 Finalidades primarias</h3>
           <p>
-            Llevamos un listado interno de personas que no desean recibir promociones; para entrar en él, responde
-            <strong>BAJA</strong> a un mensaje o escríbenos. También puedes inscribirte en el Registro Público para Evitar
-            Publicidad de la Procuraduría Federal del Consumidor (PROFECO).
+            Sus datos personales se tratan para las siguientes finalidades, que son necesarias para la existencia, el
+            mantenimiento y el cumplimiento de la relación jurídica que usted establece con la Responsable:
+          </p>
+          <ol type="a">
+            <li>Agendar, confirmar, reagendar y cancelar sus citas, incluidas las reservadas en línea, y enviarle confirmaciones y recordatorios por WhatsApp, mensaje de texto o correo electrónico.</li>
+            <li>Valorar si un tratamiento es adecuado para usted y realizarlo de manera segura.</li>
+            <li>Integrar y actualizar su Ficha clínica, comparar su evolución entre sesiones, sugerirle la fecha de su siguiente sesión y avisarle por WhatsApp cuando ésta se aproxime.</li>
+            <li>Administrar sus paquetes de sesiones, pagos, abonos, saldos y certificados de regalo, y emitir los comprobantes fiscales que solicite.</li>
+            <li>Inscribirle en los cursos que contrate, darle seguimiento y emitir su constancia.</li>
+            <li>Atender sus dudas, comentarios, quejas, aclaraciones y solicitudes, incluidas las relativas a sus datos personales.</li>
+            <li>Llevar la administración interna del negocio: la organización de la agenda del personal, el control de cobros y comisiones, y la elaboración de reportes internos de operación.</li>
+            <li>Cumplir las obligaciones legales, fiscales y contables aplicables, y atender los requerimientos de las autoridades competentes.</li>
+          </ol>
+
+          <h3>4.2 Finalidades secundarias</h3>
+          <p>
+            Adicionalmente, y siempre que usted no manifieste su negativa, sus datos podrán tratarse para las siguientes
+            finalidades, que no son necesarias para la prestación de los servicios, pero que permiten brindarle una mejor
+            atención:
+          </p>
+          <ol type="a">
+            <li>Enviarle promociones, descuentos, códigos promocionales y novedades, así como invitaciones a volver cuando haya transcurrido tiempo desde su última visita.</li>
+            <li>Solicitarle que califique su experiencia o que publique una reseña.</li>
+            <li>Enviarle una felicitación con motivo de su cumpleaños.</li>
+            <li>Utilizar fotografías de antes y después de su tratamiento en redes sociales o en materiales informativos, exclusivamente con su autorización específica y por escrito para cada caso y sin mostrar su rostro ni datos que le identifiquen, salvo que dicha autorización lo prevea expresamente.</li>
+          </ol>
+          <p>
+            Cuando reserve en línea, el envío de promociones por WhatsApp requiere, además, que usted marque la casilla
+            correspondiente.
           </p>
 
-          <h2>8. Menores de edad</h2>
+          <h3>4.3 Mecanismos para manifestar su negativa</h3>
+          <p>Usted puede negarse, en cualquier momento, a que sus datos se traten para las finalidades secundarias, mediante cualquiera de los siguientes mecanismos:</p>
+          <ol type="i">
+            <li>Respondiendo «BAJA» a cualquier mensaje promocional.</li>
+            <li>Enviando un correo electrónico a <a href="mailto:lifeskincare@outlook.com">lifeskincare@outlook.com</a> con el asunto «Negativa de finalidades secundarias».</li>
+            <li>No marcando la casilla de promociones al reservar en línea.</li>
+            <li>Manifestándolo en recepción, al registrarse o en cualquier visita posterior.</li>
+          </ol>
           <p>
-            Solo atendemos a menores de edad con el consentimiento y la presencia de su madre, padre o tutor, quien nos
-            proporcionará sus datos y firmará las autorizaciones necesarias.
+            Su negativa no será motivo para negarle los servicios que solicite ni para dar por terminada la relación que
+            mantenga con la Responsable.
           </p>
 
-          <h2>9. Nuestro sitio web</h2>
+          <h2 id="consentimiento">5. Consentimiento</h2>
           <p>
-            Este sitio no utiliza cookies de rastreo ni de publicidad. Solo guarda en tu navegador el idioma que elegiste
-            (español o inglés).
+            <strong>Datos de identificación, de contacto, sobre la relación comercial y fiscales.</strong> Se entenderá que
+            usted consiente su tratamiento cuando, habiendo tenido a su disposición este Aviso, no manifieste su
+            oposición. Al reservar en línea, usted otorga su consentimiento al marcar la casilla «Leí y acepto el aviso de
+            privacidad»; la Plataforma registra la fecha y la versión del Aviso aceptado.
           </p>
           <p>
-            Nuestra reserva en línea está en <strong>reservas.lifeskincareirapuato.com/lifeskin</strong>. Ahí te pedimos tu nombre,
-            tu WhatsApp y, si quieres, tu correo y alguna nota; no te pedimos datos de salud. Los usamos para agendar tu
-            cita y avisarte de ella, según las finalidades de este aviso. Para frenar reservas hechas por programas
-            automáticos, la página usa la verificación de Cloudflare (Turnstile), que revisa datos técnicos de tu
-            navegador solo para ese fin.
+            <strong>Datos patrimoniales y financieros.</strong> Se tratan exclusivamente en la medida necesaria para
+            cumplir las obligaciones derivadas de la relación jurídica que usted celebra con la Responsable (pagos,
+            abonos, saldos, paquetes de sesiones y certificados de regalo).
           </p>
-
-          <h2>10. ¿Cuánto tiempo conservamos tus datos?</h2>
           <p>
-            Mientras seas nuestra clienta o cliente, y después solo el tiempo necesario para cumplir con las finalidades
-            de este aviso y con las leyes aplicables (por ejemplo, las fiscales). Pasado ese tiempo, los bloqueamos y los
-            eliminamos de forma segura.
-          </p>
-
-          <h2>11. Cambios a este aviso</h2>
-          <p>
-            Cualquier cambio a este aviso de privacidad se publicará en esta página con su fecha de actualización. Si el
-            cambio es importante, también te avisaremos por WhatsApp o correo.
+            <strong>Datos personales sensibles.</strong> Sólo se recaban y tratan con su consentimiento expreso y por
+            escrito, que usted otorga mediante su firma autógrafa en el formato de consentimiento que se le entregará
+            antes de su primera valoración o tratamiento, o mediante firma electrónica o el mecanismo de autenticación que,
+            en su caso, se establezca. Una vez firmado el formato, el personal registra en la Plataforma la fecha de su
+            otorgamiento; sin dicho registro, la Plataforma no permite guardar su Ficha clínica. El formato firmado se
+            conserva en un expediente físico de acceso restringido.
           </p>
 
-          <h2>12. ¿Ante quién puedes acudir?</h2>
+          <h2 id="seguridad">6. Ficha clínica y medidas de seguridad</h2>
           <p>
-            Si consideras que tu derecho a la protección de datos personales ha sido vulnerado, puedes acudir a la
-            Secretaría Anticorrupción y Buen Gobierno, autoridad encargada de la protección de datos personales en
-            posesión de los particulares.
+            La Responsable ha adoptado medidas de seguridad administrativas, técnicas y físicas para proteger sus datos
+            personales contra daño, pérdida, alteración, destrucción, o uso, acceso o tratamiento no autorizado, entre las
+            que se encuentran las siguientes:
+          </p>
+          <ul>
+            <li><strong>Acceso restringido a la Ficha clínica:</strong> sólo pueden consultarla y llenarla las personas especialistas que le atienden y la Responsable. Para dar continuidad a su tratamiento, las especialistas que le atienden pueden consultar sus sesiones anteriores, incluso las registradas por otras especialistas. El personal de recepción y los demás usuarios de la Plataforma no tienen acceso a sus datos de salud.</li>
+            <li><strong>Control de acceso:</strong> el personal ingresa a la Plataforma con usuario y contraseña, que deben renovarse periódicamente, y sólo puede consultar la información que corresponde a su función.</li>
+            <li><strong>Trazabilidad:</strong> la Plataforma registra quién y cuándo creó cada Ficha clínica, así como quién y cuándo la modificó por última vez.</li>
+            <li><strong>Comunicaciones cifradas:</strong> la Plataforma y la página de reserva en línea operan exclusivamente mediante conexiones cifradas (HTTPS).</li>
+            <li><strong>Confidencialidad:</strong> el personal y los encargados que intervienen en el tratamiento están obligados a guardar confidencialidad respecto de sus datos personales, obligación que subsiste aun después de concluida su relación con la Responsable.</li>
+            <li><strong>Resguardo físico:</strong> los formatos de consentimiento y los demás documentos en papel que contengan sus datos se conservan en un lugar de acceso restringido.</li>
+          </ul>
+          <p>
+            En caso de que ocurra una vulneración de seguridad que afecte de forma significativa sus derechos patrimoniales
+            o morales, la Responsable se lo informará sin dilación, indicándole la naturaleza del incidente, los datos
+            personales comprometidos, las recomendaciones para proteger sus intereses y las acciones correctivas adoptadas.
+          </p>
+
+          <h2 id="transferencias">7. Encargados y transferencias</h2>
+          <p>La Responsable <strong>no vende, renta ni comercializa</strong> sus datos personales.</p>
+          <p>
+            Para cumplir las finalidades de este Aviso, la Responsable se apoya en los siguientes encargados, que tratan
+            sus datos únicamente por cuenta de ella, conforme a sus instrucciones, con obligación de confidencialidad y sin
+            poder utilizarlos para fines propios:
+          </p>
+          <ul>
+            <li>El proveedor de la Plataforma y de su servicio de almacenamiento en la nube, cuyos servidores pueden ubicarse fuera de México (por ejemplo, en los Estados Unidos de América). En él se almacena también su Ficha clínica.</li>
+            <li>Cloudflare, Inc., que publica la Plataforma y la página de reserva en línea, y verifica que las reservas no provengan de programas automatizados.</li>
+            <li>El proveedor del servicio de correo electrónico mediante el cual se avisa a recepción de cada reserva o cancelación en línea y se envía a la Responsable el reporte semanal del negocio.</li>
+            <li>WhatsApp (Meta Platforms, Inc.), para enviarle confirmaciones, recordatorios, avisos sobre su siguiente sesión y, salvo que se haya negado, promociones. Estos mensajes pueden enviarse desde el número del negocio o de forma automatizada, a través de la plataforma de WhatsApp Business de Meta o de un proveedor autorizado por ésta.</li>
+            <li>Instituciones bancarias y procesadores de pago, cuando usted paga con tarjeta, por transferencia o en línea.</li>
+            <li>El contador de la Responsable y el proveedor autorizado de certificación de CFDI, cuando usted solicita factura.</li>
+          </ul>
+          <p>
+            Sus datos personales sensibles se almacenan únicamente en la Plataforma y no se comunican a ningún otro
+            encargado. Cuando alguno de los encargados trate sus datos fuera del territorio nacional, la Responsable
+            procurará que lo haga con un nivel de protección equivalente al previsto en este Aviso y en la Ley.
+          </p>
+          <p>
+            La Responsable no realiza transferencias de sus datos personales que requieran su consentimiento. Únicamente
+            podrá transferirlos sin su consentimiento en los supuestos previstos en la Ley; por ejemplo, para atender un
+            requerimiento fundado y motivado de autoridad competente, cuando resulte necesario para la prevención o el
+            diagnóstico médico o la prestación de asistencia sanitaria en una emergencia, o para el reconocimiento,
+            ejercicio o defensa de un derecho en un proceso judicial. Si en el futuro fuera necesaria una transferencia que
+            requiera su consentimiento, éste se le solicitará previamente.
+          </p>
+
+          <h2 id="arco">8. Derechos ARCO</h2>
+          <p>Usted tiene derecho a:</p>
+          <ul>
+            <li><strong>Acceso:</strong> conocer qué datos personales suyos tiene la Responsable, para qué los utiliza y las condiciones de su tratamiento, incluida la información de su Ficha clínica.</li>
+            <li><strong>Rectificación:</strong> solicitar la corrección de sus datos cuando sean inexactos, estén incompletos o no se encuentren actualizados.</li>
+            <li><strong>Cancelación:</strong> solicitar que sus datos se eliminen de los registros de la Responsable, previo periodo de bloqueo, cuando considere que no son necesarios para las finalidades de este Aviso o que se tratan en contravención de la Ley.</li>
+            <li><strong>Oposición:</strong> oponerse al tratamiento de sus datos para fines específicos.</li>
+          </ul>
+
+          <h3>8.1 Requisitos de la solicitud</h3>
+          <p>
+            La solicitud deberá presentarse por correo electrónico a
+            <a href="mailto:lifeskincare@outlook.com">lifeskincare@outlook.com</a> o por escrito en el domicilio de la
+            Responsable, y contener:
+          </p>
+          <ol type="a">
+            <li>Su nombre completo y un medio (correo electrónico o teléfono) para comunicarle la respuesta.</li>
+            <li>Copia de una identificación oficial vigente o, si actúa por medio de representante, la identificación de éste y el documento que acredite su representación.</li>
+            <li>La descripción clara y precisa de los datos personales respecto de los cuales busca ejercer alguno de los derechos ARCO, y del derecho que desea ejercer.</li>
+            <li>Cualquier otro elemento o documento que facilite la localización de sus datos.</li>
+            <li>En el caso de rectificación, las modificaciones que solicita y la documentación que sustente su petición.</li>
+          </ol>
+          <p>
+            Si la solicitud no contiene la información necesaria, la Responsable podrá requerirle, por una sola vez, que la
+            complemente; el plazo de respuesta comenzará a correr a partir de que se reciba la información completa.
+          </p>
+
+          <h3>8.2 Plazos, forma de respuesta y costos</h3>
+          <p>
+            La Responsable le comunicará la determinación adoptada en un plazo máximo de <strong>veinte días
+            hábiles</strong>, contados desde la fecha en que reciba su solicitud completa y, si resulta procedente, la hará
+            efectiva dentro de los <strong>quince días hábiles</strong> siguientes a la fecha en que le comunique la
+            respuesta. Ambos plazos podrán ampliarse una sola vez por un periodo igual, cuando las circunstancias del caso
+            lo justifiquen, lo que se le notificará oportunamente.
+          </p>
+          <p>
+            La respuesta se le enviará al correo electrónico que haya señalado o, si así lo prefiere, se le entregará en el
+            domicilio de la Responsable. Tratándose del derecho de acceso, la información se pondrá a su disposición en
+            copias simples o en documentos electrónicos.
+          </p>
+          <p>
+            El ejercicio de los derechos ARCO es gratuito. Únicamente podrán cobrarse, en su caso, los gastos justificados
+            de envío o el costo de reproducción en copias u otros formatos.
+          </p>
+          <p>
+            La Responsable podrá negar el ejercicio de los derechos ARCO en los supuestos que prevé la Ley; por ejemplo,
+            cuando no se acredite la identidad de quien lo solicita o la de su representante, cuando sus datos no obren en
+            los registros de la Responsable, cuando exista un impedimento legal o cuando se lesionen derechos de terceros.
+            En tal caso, se le informará el motivo de la negativa. Asimismo, no podrán cancelarse los datos que deban
+            conservarse por disposición legal (por ejemplo, la información fiscal) o que sean necesarios para cumplir
+            obligaciones derivadas de la relación jurídica que mantenga con la Responsable.
+          </p>
+
+          <h2 id="revocacion">9. Revocación del consentimiento</h2>
+          <p>
+            Usted puede revocar en cualquier momento el consentimiento que haya otorgado para el tratamiento de sus datos
+            personales, en la medida en que la Ley lo permita, mediante una solicitud presentada por los medios, con los
+            requisitos y dentro de los plazos señalados en el apartado 8. La revocación no tendrá efectos retroactivos.
+          </p>
+          <p>
+            Si revoca su consentimiento para el tratamiento de datos personales sensibles, la Responsable dejará de
+            registrar datos nuevos en su Ficha clínica a partir de que reciba su solicitud y, si así lo pide, cancelará los
+            ya registrados, salvo aquellos que deba conservar por disposición legal. Sin estos datos es posible que algunos
+            tratamientos no puedan realizarse de forma segura, por lo que la Responsable podría verse impedida para
+            prestarlos.
+          </p>
+
+          <h2 id="limitacion">10. Limitación del uso o divulgación</h2>
+          <p>Además de los mecanismos señalados en el apartado 4.3, usted puede limitar el uso o la divulgación de sus datos personales mediante:</p>
+          <ul>
+            <li>Su inscripción en el listado de exclusión de la Responsable, en el que se registran las personas que no desean recibir promociones. Para ello, responda «BAJA» a cualquier mensaje promocional o envíe su solicitud a <a href="mailto:lifeskincare@outlook.com">lifeskincare@outlook.com</a>; su inscripción se le confirmará por el mismo medio.</li>
+            <li>Su inscripción en el Registro Público para Evitar Publicidad (REPEP) de la Procuraduría Federal del Consumidor (PROFECO).</li>
+          </ul>
+
+          <h2 id="tecnologias">11. Sitio web, reserva en línea y tecnologías de rastreo</h2>
+          <p>
+            El sitio www.lifeskincareirapuato.com y la página de reserva en línea
+            (<strong>reservas.lifeskincareirapuato.com/lifeskin</strong>) no utilizan cookies, web beacons ni otras
+            tecnologías de rastreo con fines publicitarios o de elaboración de perfiles. Únicamente guardan en el
+            almacenamiento local de su navegador la siguiente información, que usted puede borrar en cualquier momento
+            desde la configuración de éste:
+          </p>
+          <ul>
+            <li>El idioma (español o inglés) y el modo de visualización (claro u oscuro) que elija.</li>
+            <li>En la página de reserva, el enlace de invitación con el que, en su caso, haya ingresado, para que pueda volver a reservar con él.</li>
+          </ul>
+          <p>
+            En la página de reserva se le solicitan únicamente su nombre, su número de WhatsApp y, de manera opcional, su
+            correo electrónico y alguna indicación para su cita; esos datos se utilizan para agendar su cita y comunicarse
+            con usted conforme a las finalidades de este Aviso. Para impedir reservas hechas por programas automatizados,
+            la página utiliza el servicio de verificación Turnstile de Cloudflare, Inc., que analiza datos técnicos de su
+            navegador y de su conexión con ese único propósito.
+          </p>
+
+          <h2 id="menores">12. Personas menores de edad</h2>
+          <p>
+            La Responsable únicamente presta servicios a personas menores de edad con el consentimiento y en presencia de
+            su madre, padre, tutor o de quien ejerza su representación legal, quien proporcionará sus datos personales y
+            otorgará, en su caso, el consentimiento por escrito para el tratamiento de datos personales sensibles.
+          </p>
+
+          <h2 id="conservacion">13. Conservación, bloqueo y supresión</h2>
+          <p>
+            Sus datos personales se conservarán mientras dure la relación con la Responsable y, posteriormente, sólo por el
+            plazo necesario para cumplir las finalidades de este Aviso y las obligaciones legales aplicables; por ejemplo,
+            la documentación fiscal y contable se conserva durante el plazo que establece el Código Fiscal de la Federación
+            (por regla general, cinco años).
+          </p>
+          <p>
+            Concluidos dichos plazos, sus datos se bloquearán, es decir, se conservarán únicamente para determinar posibles
+            responsabilidades derivadas de su tratamiento, sin que puedan utilizarse para ningún otro fin, durante el plazo
+            de prescripción legal o contractual aplicable y, transcurrido éste, se suprimirán de forma segura.
+          </p>
+
+          <h2 id="cambios">14. Cambios al Aviso</h2>
+          <p>
+            Este Aviso puede modificarse para atender novedades legislativas, políticas internas, nuevos requerimientos para
+            la prestación de los servicios o cambios en la Plataforma. Las modificaciones se publicarán en esta página
+            (www.lifeskincareirapuato.com/aviso-de-privacidad.html), con su fecha de actualización y su número de versión.
+          </p>
+          <p>
+            Cuando un cambio sea relevante, en particular si se incorporan nuevas finalidades que requieran su
+            consentimiento o se modifica la forma en que se tratan sus datos personales sensibles, también se le informará
+            por WhatsApp o por correo electrónico y, cuando la Ley lo exija, se le solicitará nuevamente su consentimiento.
+          </p>
+
+          <h2 id="autoridad">15. Autoridad competente</h2>
+          <p>
+            Si considera que su derecho a la protección de datos personales ha sido lesionado por alguna conducta u omisión
+            de la Responsable, o presume alguna violación a la Ley, puede acudir ante la Secretaría Anticorrupción y Buen
+            Gobierno, autoridad encargada de la protección de datos personales en posesión de los particulares. Asimismo,
+            si no recibe respuesta a una solicitud de derechos ARCO dentro de los plazos señalados, o no está conforme con
+            ella, podrá iniciar ante dicha autoridad el procedimiento de protección de derechos previsto en la Ley.
+          </p>
+
+          <h2 id="aceptacion">16. Aceptación</h2>
+          <p>
+            Al proporcionar sus datos personales, al marcar la casilla de aceptación en la reserva en línea o al firmar el
+            formato de consentimiento correspondiente, usted reconoce haber leído y entendido este Aviso y otorga su
+            consentimiento para el tratamiento de sus datos en los términos aquí descritos. Tratándose de datos personales
+            sensibles, su consentimiento sólo se tendrá por otorgado mediante el formato firmado a que se refiere el
+            apartado 5.
           </p>
         </article>
       </div>
