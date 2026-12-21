@@ -25,8 +25,8 @@
     "otros tratamientos": "Other treatments"
   };
   var TEXTOS = {
-    es: { precio: "Precio", desde: "desde", duracion: "Duración", minutos: "minutos", reservar: "Reservar en línea", whatsapp: "Pregunta por WhatsApp" },
-    en: { precio: "Price", desde: "from", duracion: "Duration", minutos: "minutes", reservar: "Book online", whatsapp: "Ask on WhatsApp" }
+    es: { precio: "Precio", desde: "desde", duracion: "Duración", minutos: "minutos", reservar: "Reservar en línea", whatsapp: "Pregunta por WhatsApp", valoracion: "Pide tu valoración", mensaje: "Hola, quiero pedir una valoración para: " },
+    en: { precio: "Price", desde: "from", duracion: "Duration", minutos: "minutes", reservar: "Book online", whatsapp: "Ask on WhatsApp", valoracion: "Request your assessment", mensaje: "Hi, I would like to request an assessment for: " }
   };
 
   var script = document.currentScript;
@@ -71,8 +71,12 @@
   }
 
   function claveDe(tarjeta) {
+    // Se guarda la primera vez: el botón puede cambiar de enlace (pintarBoton)
+    var guardada = tarjeta.getAttribute("data-sitio-clave");
+    if (guardada) return guardada;
     var enlace = tarjeta.querySelector('a[href*="?servicio="]');
     var m = enlace && /[?&]servicio=([a-z0-9-]+)/.exec(enlace.getAttribute("href"));
+    if (m) tarjeta.setAttribute("data-sitio-clave", m[1]);
     return m ? m[1] : null;
   }
 
@@ -89,12 +93,29 @@
     return resumen;
   }
 
-  // Una tarjeta que ya existe: precio y duración en el idioma de la página, la foto y si se ve
+  // Un tratamiento que en la app no se reserva en línea (se agenda después de una valoración): el botón de su tarjeta
+  // abre WhatsApp con el mensaje ya escrito, en lugar de la página de reserva
+  function pintarBoton(tarjeta, s, lang) {
+    if (s.en_linea) return;
+    var boton = tarjeta.querySelector(".service-card__reserva a");
+    var whatsapp = document.querySelector('a[href^="https://wa.me/"]:not([data-sitio-valoracion])');
+    if (!boton || !whatsapp) return;
+    var t = TEXTOS[lang];
+    boton.removeAttribute("data-reserva-texto"); // static/reserva.js ya no le pone «Reservar en línea»
+    boton.setAttribute("data-sitio-valoracion", "");
+    boton.href = whatsapp.href.split("?")[0] + "?text=" + encodeURIComponent(t.mensaje + s.nombre);
+    boton.target = "_blank";
+    boton.rel = "noopener";
+    boton.textContent = t.valoracion;
+  }
+
+  // Una tarjeta que ya existe: precio y duración en el idioma de la página, la foto y si se ve; y su botón
   function pintarExistente(tarjeta, s, lang) {
     if (!s.visible) {
       tarjeta.style.display = "none";
       return;
     }
+    pintarBoton(tarjeta, s, lang);
     var resumen = marcarLineas(tarjeta);
     if (!resumen) return;
     var precio = textoPrecio(s, lang);
