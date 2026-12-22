@@ -34,7 +34,7 @@
     "description": "Spa y centro de bienestar en Irapuato, Guanajuato. Masajes terapéuticos, limpiezas faciales, tratamientos corporales reductivos y depilación láser.",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Blvd. Manuel Gómez Morín 3631, Las Heras 2da Secc.",
+      "streetAddress": "Blvd. Manuel Gómez Morín 3631, Col. Las Eras",
       "postalCode": "36640",
       "addressLocality": "Irapuato",
       "addressRegion": "Guanajuato",
@@ -208,14 +208,10 @@
           <p class="muted">Capacítate con nosotros.</p>
         </div>
 
-        <!-- Carrusel Cursos -->
+        <!-- Carrusel Cursos (con una sola foto no lleva flechas ni puntos; para anunciar otro curso se agrega otra
+             «carousel__slide» y su punto) -->
         <div class="carousel carousel--courses" data-carousel role="group" aria-label="Galería de cursos">
           <div class="carousel__track">
-            <div class="carousel__slide">
-              <a href="./Servicios/Cursos.html">
-                <img src="./images/Cursos/Curso_1.webp" srcset="./images/Cursos/Curso_1-600.webp 600w, ./images/Cursos/Curso_1.webp 1100w" sizes="(min-width: 981px) 420px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Clase de masajes: viernes de 3 a 4 pm, $120 por sesión, sin experiencia previa" data-en-alt="Massage class: Fridays from 3 to 4 pm, $120 per session, no experience needed" width="1089" height="1600" />
-              </a>
-            </div>
             <div class="carousel__slide">
               <a href="./Servicios/Cursos.html">
                 <img src="./images/Cursos/Masaje_Profesional.webp" srcset="./images/Cursos/Masaje_Profesional-600.webp 600w, ./images/Cursos/Masaje_Profesional.webp 1100w" sizes="(min-width: 981px) 420px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Curso de Masaje Profesional con certificación: moxibustión, ventosas, vendaje neuromuscular, masaje visceral, drenaje linfático y masaje craneal" data-en-alt="Certified Professional Massage course: moxibustion, cupping, neuromuscular taping, visceral massage, lymphatic drainage and cranial massage" width="1138" height="1280" />
@@ -228,7 +224,6 @@
 
           <div class="carousel__dots" role="group" aria-label="Seleccionar curso">
             <button class="dot active" type="button" aria-label="Curso 1" data-en-aria-label="Course 1"></button>
-            <button class="dot" type="button" aria-label="Curso 2" data-en-aria-label="Course 2"></button>
           </div>
         </div>
       </div>
@@ -414,6 +409,7 @@
         const dots = Array.from(carousel.querySelectorAll('.dot'));
 
         if (!track || !slides.length) return;
+        carousel.classList.toggle('carousel--una', slides.length === 1);
 
         let index = 0;
         let autoplayId;
