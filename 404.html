@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- GitHub Pages muestra esta página en cualquier dirección que no existe: por eso todas las rutas empiezan con «/» -->
+  <link rel="icon" type="image/jpeg" href="/images/icono.jpg" />
+  <title data-en="Page not found | Life Skin Care Irapuato">Página no encontrada | Life Skin Care Irapuato</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#4a2d24" />
+  <link rel="stylesheet" href="/static/styles.css" />
+  <link rel="stylesheet" href="/static/modo.css" />
+  <!-- Modo claro u oscuro antes de pintar (sin parpadeo) -->
+  <script src="/static/modo.js"></script>
+  <script src="/static/idioma.js" defer></script>
+</head>
+
+<body>
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="/" aria-label="Life Skin Care Irapuato, inicio" data-en-aria-label="Life Skin Care Irapuato, home">
+        <span class="brand__text">Life Skin Care Irapuato</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal" data-en-aria-label="Main navigation">
+        <a href="/#services" data-en="Services">Servicios</a>
+        <a href="/#about" data-en="About Us">Acerca de Nosotros</a>
+        <a href="/#cursos" data-en="Courses">Cursos</a>
+        <a href="https://reservas.lifeskincareirapuato.com/lifeskin" class="btn btn--sm" data-en="Book">Reserva</a>
+        <label class="sr-only" for="language-select" data-en="Language selector">Selector de idioma</label>
+        <select id="language-select" class="language-select" aria-label="Selector de idioma" data-en-aria-label="Language selector">
+          <option value="es" selected>Español</option>
+          <option value="en">English</option>
+        </select>
+        <button type="button" class="modo-boton" data-modo-boton></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--light">
+      <div class="container no-encontrada">
+        <h1 data-en="We can't find that page">No encontramos esa página</h1>
+        <p class="lead" data-en="The address may have changed or have a typo. From here you can go back to the home page, see our services or message us on WhatsApp.">
+          Puede que la dirección haya cambiado o tenga un error. Desde aquí puedes volver al inicio, ver nuestros servicios o escribirnos por WhatsApp.
+        </p>
+        <div class="hero__actions">
+          <a class="btn" href="/" data-en="Go to the home page">Ir al inicio</a>
+          <a class="btn btn--ghost" href="/#services" data-en="See our services">Ver nuestros servicios</a>
+          <a class="btn btn--ghost" href="https://wa.me/524621059586" target="_blank" rel="noopener" data-en="Message us on WhatsApp">Escríbenos por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© Life Skin Care Irapuato. <span data-en="All rights reserved.">Todos los derechos reservados.</span></p>
+      <div class="footer__links">
+        <a href="/#contact" data-en="Book">Reserva</a>
+        <a href="/aviso-de-privacidad.html" data-en="Privacy notice">Aviso de privacidad</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

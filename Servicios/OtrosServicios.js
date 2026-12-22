@@ -4,7 +4,7 @@ document.addEventListener("DOMContentLoaded", () => {
       htmlLang: "es",
       title: "Otros Servicios Estéticos en Irapuato | Life Skin Care",
       description:
-        "Tratamientos antiaging y eliminación de verrugas con Plamapen en Life Skin Care Irapuato, Guanajuato. Tecnología avanzada para el cuidado estético de tu piel.",
+        "Tratamientos antiaging y eliminación de verrugas con Plasma Pen en Life Skin Care Irapuato, Guanajuato. Tecnología avanzada para el cuidado estético de tu piel.",
       reserveNav: "Reserva",
       selectEs: "Español",
       heroPill: "Cuidado Estético Avanzado",
@@ -28,10 +28,10 @@ document.addEventListener("DOMContentLoaded", () => {
         {
           eyebrow: "Eliminación de Verrugas",
           title: "Precisión, seguridad y cuidado estético",
-          summary: "Tecnología Plamapen para remover lesiones cutáneas sin cirugía.",
+          summary: "Tecnología Plasma Pen para remover lesiones cutáneas sin cirugía.",
           price: "Precio según tamaño y ubicación",
           description:
-            "El tratamiento con Plamapen utiliza energía de plasma para eliminar verrugas y pequeñas imperfecciones de forma precisa y segura.",
+            "El tratamiento con Plasma Pen utiliza energía de plasma para eliminar verrugas y pequeñas imperfecciones de forma precisa y segura.",
           list: [
             "Procedimiento no invasivo y controlado.",
             "Mínima cicatrización y rápida recuperación.",
@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded", () => {
       htmlLang: "en",
       title: "Other Aesthetic Services in Irapuato | Life Skin Care",
       description:
-        "Antiaging treatments and wart removal with Plamapen at Life Skin Care Irapuato, Guanajuato. Advanced technology for the aesthetic care of your skin.",
+        "Antiaging treatments and wart removal with Plasma Pen at Life Skin Care Irapuato, Guanajuato. Advanced technology for the aesthetic care of your skin.",
       reserveNav: "Book",
       selectEs: "Spanish",
       heroPill: "Advanced Aesthetic Care",
@@ -71,10 +71,10 @@ document.addEventListener("DOMContentLoaded", () => {
         {
           eyebrow: "Wart Removal",
           title: "Precision, safety and aesthetic care",
-          summary: "Plamapen technology to remove skin lesions without surgery.",
+          summary: "Plasma Pen technology to remove skin lesions without surgery.",
           price: "Price based on size and location",
           description:
-            "The Plamapen treatment uses plasma energy to precisely and safely remove warts and small skin imperfections.",
+            "The Plasma Pen treatment uses plasma energy to precisely and safely remove warts and small skin imperfections.",
           list: [
             "Non-invasive and controlled procedure.",
             "Minimal scarring and fast recovery.",

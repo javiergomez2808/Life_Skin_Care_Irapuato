@@ -28,9 +28,14 @@
     "@context": "https://schema.org",
     "@type": "HealthAndBeautyBusiness",
     "name": "Life Skin Care Irapuato",
+    "url": "https://www.lifeskincareirapuato.com/",
+    "logo": "https://www.lifeskincareirapuato.com/images/life_skin_care_color.jpg",
+    "image": "https://www.lifeskincareirapuato.com/images/og-image.jpg",
     "description": "Spa y centro de bienestar en Irapuato, Guanajuato. Masajes terapéuticos, limpiezas faciales, tratamientos corporales reductivos y depilación láser.",
     "address": {
       "@type": "PostalAddress",
+      "streetAddress": "Blvd. Manuel Gómez Morín 3631, Las Heras 2da Secc.",
+      "postalCode": "36640",
       "addressLocality": "Irapuato",
       "addressRegion": "Guanajuato",
       "addressCountry": "MX"
@@ -38,7 +43,7 @@
     "telephone": "+524621059586",
     "openingHours": ["Mo-Fr 10:00-20:00", "Sa 10:00-14:00"],
     "priceRange": "$$",
-    "hasMap": "https://maps.google.com/?q=Life+Skin+Care+Irapuato"
+    "hasMap": "https://maps.app.goo.gl/B1ajuZRNjHfoUyRd9"
   }
   </script>
   <link rel="stylesheet" href="./static/styles.css" />
@@ -47,18 +52,18 @@
   <script src="./static/modo.js"></script>
   <script src="./static/fondos.js" defer></script>
   <script src="./index.js" defer></script>
-  <script src="./static/reserva.js" defer></script>
+  <script src="./static/idioma.js" defer></script>
 </head>
 
 <body>
        <!-- Top Bar -->
   <header class="topbar">
     <div class="container topbar__inner">
-      <a class="brand" href="#home" aria-label="Life Skin Care Irapuato Home">
+      <a class="brand" href="#home" aria-label="Life Skin Care Irapuato, inicio" data-en-aria-label="Life Skin Care Irapuato, home">
         <span class="brand__text">Life Skin Care Irapuato</span>
       </a>
 
-      <nav class="nav" aria-label="Primary navigation">
+      <nav class="nav" aria-label="Navegación principal" data-en-aria-label="Main navigation">
         <a href="#services">Servicios</a>
         <a href="#about">Acerca de Nosotros</a>
         <a href="#reviews">Reseñas</a>
@@ -84,38 +89,38 @@
           <h1>Life Skin Care Irapuato</h1>
         </div>
 
-        <div class="carousel carousel--hero" data-carousel aria-label="Galería de imágenes del spa">
+        <div class="carousel carousel--hero" data-carousel role="group" aria-label="Galería de imágenes del spa">
           <div class="carousel__track">
             <div class="carousel__slide">
              <a href="./Servicios/Faciales.html"> 
-              <img src="./images/Carrusel_inicio/Aparatologia.jpg" srcset="./images/Carrusel_inicio/Aparatologia-600.jpg 600w, ./images/Carrusel_inicio/Aparatologia.jpg 1100w" sizes="(min-width: 1024px) 480px, calc(100vw - 40px)" fetchpriority="high" alt="Area de aparatologia" width="1100" height="1237" />
+              <img src="./images/Carrusel_inicio/Aparatologia.webp" srcset="./images/Carrusel_inicio/Aparatologia-600.webp 600w, ./images/Carrusel_inicio/Aparatologia.webp 1100w" sizes="(min-width: 1024px) 480px, calc(100vw - 40px)" fetchpriority="high" alt="Área de aparatología" data-en-alt="Facial equipment area" width="1100" height="1237" />
             </a>
             </div>
             <div class="carousel__slide">
               <a href="./Servicios/Faciales.html">
-                <img src="./images/Carrusel_inicio/Faciales.jpg" srcset="./images/Carrusel_inicio/Faciales-600.jpg 600w, ./images/Carrusel_inicio/Faciales.jpg 1100w" sizes="(min-width: 1024px) 480px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Cabina de tratamientos faciales" width="1100" height="1237" />
+                <img src="./images/Carrusel_inicio/Faciales.webp" srcset="./images/Carrusel_inicio/Faciales-600.webp 600w, ./images/Carrusel_inicio/Faciales.webp 1100w" sizes="(min-width: 1024px) 480px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Cabina de tratamientos faciales" data-en-alt="Facial treatment room" width="1100" height="1237" />
             </a>
               </div>
             <div class="carousel__slide">
              <a href="./Servicios/Masajes.html">
-               <img src="./images/Carrusel_inicio/Masaje_relajante.jpg" srcset="./images/Carrusel_inicio/Masaje_relajante-600.jpg 600w, ./images/Carrusel_inicio/Masaje_relajante.jpg 1100w" sizes="(min-width: 1024px) 480px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Espacio de masaje relajante" width="1100" height="1237" />
+               <img src="./images/Carrusel_inicio/Masaje_relajante.webp" srcset="./images/Carrusel_inicio/Masaje_relajante-600.webp 600w, ./images/Carrusel_inicio/Masaje_relajante.webp 1100w" sizes="(min-width: 1024px) 480px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Espacio de masaje relajante" data-en-alt="Relaxing massage room" width="1100" height="1237" />
             </a>
               </div>
             <div class="carousel__slide">
             <a href="./templates/Productos.html"  >
-            <img src="./images/Carrusel_inicio/Nuestros_productos.jpg" srcset="./images/Carrusel_inicio/Nuestros_productos-600.jpg 600w, ./images/Carrusel_inicio/Nuestros_productos.jpg 1100w" sizes="(min-width: 1024px) 480px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Productos de spa" width="1100" height="1237" />
+            <img src="./images/Carrusel_inicio/Nuestros_productos.webp" srcset="./images/Carrusel_inicio/Nuestros_productos-600.webp 600w, ./images/Carrusel_inicio/Nuestros_productos.webp 1100w" sizes="(min-width: 1024px) 480px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Productos de spa" data-en-alt="Spa products" width="1100" height="1237" />
             </a>
             </div>
           </div>
 
-          <button class="carousel__btn prev" aria-label="Imagen anterior">‹</button>
-          <button class="carousel__btn next" aria-label="Imagen siguiente">›</button>
+          <button class="carousel__btn prev" type="button" aria-label="Imagen anterior">‹</button>
+          <button class="carousel__btn next" type="button" aria-label="Imagen siguiente">›</button>
 
-          <div class="carousel__dots" aria-label="Seleccionar imagen">
-            <button class="dot active" aria-label="Imagen 1"></button>
-            <button class="dot" aria-label="Imagen 2"></button>
-            <button class="dot" aria-label="Imagen 3"></button>
-            <button class="dot" aria-label="Imagen 4"></button>
+          <div class="carousel__dots" role="group" aria-label="Seleccionar imagen">
+            <button class="dot active" type="button" aria-label="Imagen 1" data-en-aria-label="Image 1"></button>
+            <button class="dot" type="button" aria-label="Imagen 2" data-en-aria-label="Image 2"></button>
+            <button class="dot" type="button" aria-label="Imagen 3" data-en-aria-label="Image 3"></button>
+            <button class="dot" type="button" aria-label="Imagen 4" data-en-aria-label="Image 4"></button>
           </div>
         </div>
       </div>
@@ -140,7 +145,7 @@
             <span class="stat__label">Calificación</span>
           </div>
           <div class="stat" role="listitem">
-            <span class="stat__num">5</span>
+            <span class="stat__num">4</span>
             <span class="stat__label">Especialistas</span>
           </div>
           <div class="stat" role="listitem">
@@ -158,32 +163,32 @@
       <div class="container">
         <div class="section__head">
           <h2>Nuestros Servicios</h2>
-          <p class="muted">Elige el tratamiento que tu cuerpo y mente necesitan hoy.</p>
+          <p class="muted" data-en="Choose the treatment your body and mind need today.">Elige el tratamiento que tu cuerpo y mente necesitan hoy.</p>
         </div>
 
         <div class="services-grid">
           <a class="service-card reveal" href="./Servicios/Masajes.html">
-            <div class="service-card__media" data-fondo="./images/Masajes/Relajante.jpg"></div>
+            <div class="service-card__media" data-fondo="./images/Masajes/Relajante.webp"></div>
             <h3>Masajes</h3>
           </a>
           <a class="service-card reveal" href="./Servicios/Corporales.html">
-            <div class="service-card__media" data-fondo="./images/Corporales/Reductivo.jpg"></div>
+            <div class="service-card__media" data-fondo="./images/Corporales/Reductivo.webp"></div>
             <h3>Corporales</h3>
           </a>
           <a class="service-card reveal" href="./Servicios/Faciales.html">
-            <div class="service-card__media" data-fondo="./images/Faciales/Aparatos.jpg"></div>
+            <div class="service-card__media" data-fondo="./images/Faciales/Aparatos.webp"></div>
             <h3>Faciales</h3>
           </a>
           <a class="service-card reveal" href="./Servicios/Depilacion.html">
-            <div class="service-card__media" data-fondo="./images/Depilacion/Depilacion.jpg"></div>
+            <div class="service-card__media" data-fondo="./images/Depilacion/Depilacion.webp"></div>
             <h3>Depilación Láser Soprano Titanium</h3>
           </a>
           <a class="service-card reveal" href="./Servicios/OtrosServicios.html">
-            <div class="service-card__media" data-fondo="./images/Otros_Servicios/Verrugas.jpg"></div>
+            <div class="service-card__media" data-fondo="./images/Otros_Servicios/Verrugas.webp"></div>
             <h3>Otros Servicios</h3>
           </a>
           <a class="service-card reveal" href="./Servicios/Tatuajes.html">
-            <div class="service-card__media" data-fondo="./images/Depilacion/Tatuajes.jpg"></div>
+            <div class="service-card__media" data-fondo="./images/Depilacion/Tatuajes.webp"></div>
             <h3>Eliminación de Tatuajes</h3>
           </a>
         </div>
@@ -204,26 +209,26 @@
         </div>
 
         <!-- Carrusel Cursos -->
-        <div class="carousel carousel--courses" data-carousel aria-label="Galería de cursos">
+        <div class="carousel carousel--courses" data-carousel role="group" aria-label="Galería de cursos">
           <div class="carousel__track">
             <div class="carousel__slide">
               <a href="./Servicios/Cursos.html">
-                <img src="./images/Cursos/Curso_1.jpeg" srcset="./images/Cursos/Curso_1-600.jpeg 600w, ./images/Cursos/Curso_1.jpeg 1100w" sizes="(min-width: 981px) 420px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Clase de masajes: viernes de 3 a 4 pm, $120 por sesión, sin experiencia previa" width="1089" height="1600" />
+                <img src="./images/Cursos/Curso_1.webp" srcset="./images/Cursos/Curso_1-600.webp 600w, ./images/Cursos/Curso_1.webp 1100w" sizes="(min-width: 981px) 420px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Clase de masajes: viernes de 3 a 4 pm, $120 por sesión, sin experiencia previa" data-en-alt="Massage class: Fridays from 3 to 4 pm, $120 per session, no experience needed" width="1089" height="1600" />
               </a>
             </div>
             <div class="carousel__slide">
               <a href="./Servicios/Cursos.html">
-                <img src="./images/Cursos/Masaje_Profesional.jpeg" srcset="./images/Cursos/Masaje_Profesional-600.jpeg 600w, ./images/Cursos/Masaje_Profesional.jpeg 1100w" sizes="(min-width: 981px) 420px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Curso de Masaje Profesional con certificación: moxibución, ventosas, vendaje neuromuscular, masaje visceral, drenaje linfático y masaje craneal" width="1138" height="1280" />
+                <img src="./images/Cursos/Masaje_Profesional.webp" srcset="./images/Cursos/Masaje_Profesional-600.webp 600w, ./images/Cursos/Masaje_Profesional.webp 1100w" sizes="(min-width: 981px) 420px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Curso de Masaje Profesional con certificación: moxibustión, ventosas, vendaje neuromuscular, masaje visceral, drenaje linfático y masaje craneal" data-en-alt="Certified Professional Massage course: moxibustion, cupping, neuromuscular taping, visceral massage, lymphatic drainage and cranial massage" width="1138" height="1280" />
               </a>
             </div>
           </div>
 
-          <button class="carousel__btn prev" aria-label="Curso anterior">‹</button>
-          <button class="carousel__btn next" aria-label="Curso siguiente">›</button>
+          <button class="carousel__btn prev" type="button" aria-label="Curso anterior">‹</button>
+          <button class="carousel__btn next" type="button" aria-label="Curso siguiente">›</button>
 
-          <div class="carousel__dots" aria-label="Seleccionar curso">
-            <button class="dot active" aria-label="Curso 1"></button>
-            <button class="dot" aria-label="Curso 2"></button>
+          <div class="carousel__dots" role="group" aria-label="Seleccionar curso">
+            <button class="dot active" type="button" aria-label="Curso 1" data-en-aria-label="Course 1"></button>
+            <button class="dot" type="button" aria-label="Curso 2" data-en-aria-label="Course 2"></button>
           </div>
         </div>
       </div>
@@ -248,7 +253,7 @@
             <div class="highlight">
               <h3>Limpieza + Productos Amigables</h3>
               <p>Fórmulas respetuosas con la piel, libres de irritantes agresivos siempre que sea posible.</p>
-              <a class="enlace" href="./templates/Productos.html">Nuestros productos</a>
+              <a class="enlace" href="./templates/Productos.html" data-en="Our products">Nuestros productos</a>
             </div>
             <div class="highlight">
               <h3>Espacios Relajantes</h3>
@@ -278,8 +283,8 @@
           <p class="muted">Lo que dicen nuestros clientes sobre su experiencia en Life Skin Care Irapuato.</p>
         </div>
 
-        <div class="carousel carousel--reviews" data-carousel aria-label="Reseñas de clientes">
-          <div class="carousel__track">
+        <div class="carousel carousel--reviews" data-carousel role="group" aria-label="Reseñas de clientes">
+          <div class="carousel__track" lang="es">
             <article class="carousel__slide review-slide">
               <p>"Excelente atención y súper profesional. Salí completamente relajada."</p>
               <h3>María G.</h3>
@@ -322,20 +327,20 @@
             </article>
           </div>
 
-          <button class="carousel__btn prev" aria-label="Reseña anterior">‹</button>
-          <button class="carousel__btn next" aria-label="Siguiente reseña">›</button>
+          <button class="carousel__btn prev" type="button" aria-label="Reseña anterior">‹</button>
+          <button class="carousel__btn next" type="button" aria-label="Siguiente reseña">›</button>
 
-          <div class="carousel__dots" aria-label="Seleccionar reseña">
-            <button class="dot active" aria-label="Reseña 1"></button>
-            <button class="dot" aria-label="Reseña 2"></button>
-            <button class="dot" aria-label="Reseña 3"></button>
-            <button class="dot" aria-label="Reseña 4"></button>
-            <button class="dot" aria-label="Reseña 5"></button>
-            <button class="dot" aria-label="Reseña 6"></button>
-            <button class="dot" aria-label="Reseña 7"></button>
-            <button class="dot" aria-label="Reseña 8"></button>
-            <button class="dot" aria-label="Reseña 9"></button>
-            <button class="dot" aria-label="Reseña 10"></button>
+          <div class="carousel__dots" role="group" aria-label="Seleccionar reseña">
+            <button class="dot active" type="button" aria-label="Reseña 1" data-en-aria-label="Review 1"></button>
+            <button class="dot" type="button" aria-label="Reseña 2" data-en-aria-label="Review 2"></button>
+            <button class="dot" type="button" aria-label="Reseña 3" data-en-aria-label="Review 3"></button>
+            <button class="dot" type="button" aria-label="Reseña 4" data-en-aria-label="Review 4"></button>
+            <button class="dot" type="button" aria-label="Reseña 5" data-en-aria-label="Review 5"></button>
+            <button class="dot" type="button" aria-label="Reseña 6" data-en-aria-label="Review 6"></button>
+            <button class="dot" type="button" aria-label="Reseña 7" data-en-aria-label="Review 7"></button>
+            <button class="dot" type="button" aria-label="Reseña 8" data-en-aria-label="Review 8"></button>
+            <button class="dot" type="button" aria-label="Reseña 9" data-en-aria-label="Review 9"></button>
+            <button class="dot" type="button" aria-label="Reseña 10" data-en-aria-label="Review 10"></button>
           </div>
         </div>
       </div>
@@ -353,7 +358,7 @@
           </div>
 
           <div class="card contact__card">
-            <a class="btn contact__reserva" href="https://reservas.lifeskincareirapuato.com/lifeskin" data-reserva-texto>Reservar en línea</a>
+            <a class="btn contact__reserva" href="https://reservas.lifeskincareirapuato.com/lifeskin" data-en="Book online">Reservar en línea</a>
             <div class="contact__line">
             </div>
 
@@ -416,8 +421,14 @@
 
         const updateCarousel = () => {
           track.style.transform = `translateX(-${index * 100}%)`;
-          dots.forEach((dot) => dot.classList.remove('active'));
-          if (dots[index]) dots[index].classList.add('active');
+          // Las que no se ven quedan fuera del teclado y de los lectores de pantalla: con Tab se llegaba a una foto
+          // oculta, el navegador la acercaba y el carrusel quedaba con dos fotos a medias
+          slides.forEach((slide, i) => { slide.inert = i !== index; });
+          dots.forEach((dot, i) => {
+            dot.classList.toggle('active', i === index);
+            if (i === index) dot.setAttribute('aria-current', 'true');
+            else dot.removeAttribute('aria-current');
+          });
         };
 
         const nextSlide = () => {
@@ -485,6 +496,9 @@
           else prevSlide();
           startAutoplay();
         }, { passive: true });
+
+        // El carrusel nunca se desplaza por dentro (buscar en la página también podría moverlo)
+        carousel.addEventListener('scroll', () => { carousel.scrollLeft = 0; });
 
         updateCarousel();
         startAutoplay();
@@ -574,16 +588,20 @@
       const yaSalio = () => { try { return sessionStorage.getItem(CLAVE_PROMOS) === '1'; } catch { return false; } };
       if (promoPopup && !yaSalio()) {
         let antes = null; // lo que tenía el foco: ahí regresa al cerrar
+        // Con el pop-up abierto, lo de atrás queda fuera del teclado y de los lectores de pantalla
+        const fondo = document.querySelectorAll('body > header, body > main, body > footer');
         const openPopup = () => {
           antes = document.activeElement;
           promoPopup.hidden = false;
           document.body.classList.add('promo-open');
+          fondo.forEach((el) => { el.inert = true; });
           promoPopup.querySelector('.promo-popup__close')?.focus();
           try { sessionStorage.setItem(CLAVE_PROMOS, '1'); } catch { /* sin almacenamiento: puede volver a salir */ }
         };
         const closePopup = () => {
           promoPopup.hidden = true;
           document.body.classList.remove('promo-open');
+          fondo.forEach((el) => { el.inert = false; });
           if (antes && typeof antes.focus === 'function') antes.focus();
         };
 
@@ -604,20 +622,6 @@
         });
         document.addEventListener('keydown', (e) => {
           if (e.key === 'Escape' && !promoPopup.hidden) closePopup();
-        });
-      }
-
-      // Accordion for Eliminación de Tatuajes
-      const tattooCard = document.querySelector('#tatuajes [data-accordion]');
-      if (tattooCard) {
-        const trigger = tattooCard.querySelector('.service-card__toggle');
-        const panel = tattooCard.querySelector('.tattoo-panel');
-        const icon = tattooCard.querySelector('.tattoo-icon');
-        trigger.addEventListener('click', () => {
-          const isOpen = trigger.getAttribute('aria-expanded') === 'true';
-          trigger.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
-          panel.hidden = isOpen;
-          if (icon) icon.style.transform = isOpen ? '' : 'rotate(45deg)';
         });
       }
     });

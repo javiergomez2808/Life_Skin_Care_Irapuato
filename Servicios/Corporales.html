@@ -26,7 +26,8 @@
   <script src="../static/modo.js"></script>
   <script src="../static/fondos.js" defer></script>
     <script src="../Servicios/Corporales.js" defer></script>
-    <script src="../static/reserva.js" defer></script>
+    <script src="../static/idioma.js" defer></script>
+    <script src="../static/tarjetas.js" defer></script>
     <script src="../static/servicios.js" data-categorias="Corporales" defer></script>
 </head>
 <body>
@@ -34,13 +35,13 @@
   <!-- Top Bar -->
   <header class="topbar">
     <div class="container topbar__inner">
-      <a class="brand" href="../index.html#home" aria-label="Life Skin Care Irapuato Home">
+      <a class="brand" href="../index.html#home" aria-label="Life Skin Care Irapuato, inicio" data-en-aria-label="Life Skin Care Irapuato, home">
         <span class="brand__text">Life Skin Care Irapuato</span>
       </a>
 
-      <nav class="nav" aria-label="Primary navigation">
+      <nav class="nav" aria-label="Navegación principal" data-en-aria-label="Main navigation">
         <a href="https://reservas.lifeskincareirapuato.com/lifeskin" class="btn btn--sm">Reserva</a>
-        <label class="sr-only" for="language-select">Selector de idioma</label>
+        <label class="sr-only" for="language-select" data-en="Language selector">Selector de idioma</label>
         <select id="language-select" class="language-select" aria-label="Selector de idioma">
           <option value="es" selected>Español</option>
           <option value="en">English</option>
@@ -59,7 +60,7 @@
           <h1>Reductivos Corporales</h1>
         </div>
       <div class="page-banner">
-        <img fetchpriority="high" src="../images/Corporales/Reductivo.jpg" alt="Tratamientos corporales reductivos en Life Skin Care Irapuato" width="1100" height="618" style="--proporcion: 1100 / 618" />
+        <img fetchpriority="high" src="../images/Corporales/Reductivo.webp" srcset="../images/Corporales/Reductivo-600.webp 600w, ../images/Corporales/Reductivo.webp 1100w" sizes="(max-width: 640px) min(calc(100vw - 20px), 463px), 748px" alt="Tratamientos corporales reductivos en Life Skin Care Irapuato" data-en-alt="Body contouring treatments at Life Skin Care Irapuato" width="1100" height="618" style="--proporcion: 1100 / 618" />
       </div>
       </div>
     </section>
@@ -85,7 +86,7 @@
       <article class="service-card service-card--expandable reveal is-visible" data-accordion>
         <button class="service-card__toggle" type="button" aria-expanded="true">
           <div class="service-card__top">
-            <div class="service-card__image" data-fondo="../images/Corporales/Reductivo.jpg"></div>
+            <div class="service-card__image" data-fondo="../images/Corporales/Reductivo.webp"></div>
             <div class="service-card__summary">
               <span class="service-card__eyebrow">Reductivos Corporales</span>
               <h3>Moldea tu figura y revitaliza tu cuerpo</h3>
@@ -99,7 +100,7 @@
           </div>
         </button>
         <div class="service-card__reserva">
-          <a class="btn btn--sm" href="https://reservas.lifeskincareirapuato.com/lifeskin?servicio=reductivo" data-reserva-texto>Reservar en línea</a>
+          <a class="btn btn--sm" href="https://reservas.lifeskincareirapuato.com/lifeskin?servicio=reductivo" data-en="Book online">Reservar en línea</a>
         </div>
         <div class="service-card__panel">
           <p>
@@ -134,7 +135,7 @@
       <article class="service-card service-card--expandable reveal is-visible" data-accordion>
         <button class="service-card__toggle" type="button" aria-expanded="false">
           <div class="service-card__top">
-            <div class="service-card__image" data-fondo="../images/Corporales/HIFEM.jpg"></div>
+            <div class="service-card__image" data-fondo="../images/Corporales/HIFEM.webp"></div>
             <div class="service-card__summary">
               <span class="service-card__eyebrow">HIFEM</span>
               <h3>Tonificación avanzada, aumento de glúteo y firmeza corporal</h3>
@@ -147,7 +148,7 @@
           </div>
         </button>
         <div class="service-card__reserva">
-          <a class="btn btn--sm" href="https://reservas.lifeskincareirapuato.com/lifeskin?servicio=hifem" data-reserva-texto>Reservar en línea</a>
+          <a class="btn btn--sm" href="https://reservas.lifeskincareirapuato.com/lifeskin?servicio=hifem" data-en="Book online">Reservar en línea</a>
         </div>
         <div class="service-card__panel" hidden>
           <p>
@@ -184,7 +185,7 @@
       <article class="service-card service-card--expandable reveal is-visible" data-accordion>
         <button class="service-card__toggle" type="button" aria-expanded="false">
           <div class="service-card__top">
-            <div class="service-card__image" data-fondo="../images/Corporales/Anticelulitico.jpg"></div>
+            <div class="service-card__image" data-fondo="../images/Corporales/Anticelulitico.webp"></div>
             <div class="service-card__summary">
               <span class="service-card__eyebrow">Anticelulíticos</span>
               <h3>Suavidad, firmeza y armonía corporal</h3>
@@ -197,7 +198,7 @@
           </div>
         </button>
         <div class="service-card__reserva">
-          <a class="btn btn--sm" href="https://reservas.lifeskincareirapuato.com/lifeskin?servicio=anticelulitico" data-reserva-texto>Reservar en línea</a>
+          <a class="btn btn--sm" href="https://reservas.lifeskincareirapuato.com/lifeskin?servicio=anticelulitico" data-en="Book online">Reservar en línea</a>
         </div>
         <div class="service-card__panel" hidden>
           <p>
@@ -233,7 +234,7 @@
       <article class="service-card service-card--expandable reveal is-visible" data-accordion>
         <button class="service-card__toggle" type="button" aria-expanded="false">
           <div class="service-card__top">
-            <div class="service-card__image" data-fondo="../images/Corporales/POSTQUIRURGICOS.jpeg"></div>
+            <div class="service-card__image" data-fondo="../images/Corporales/POSTQUIRURGICOS.webp"></div>
             <div class="service-card__summary">
               <span class="service-card__eyebrow">Postquirúrgicos</span>
               <h3>Recuperación segura y bienestar integral</h3>
@@ -247,7 +248,7 @@
           </div>
         </button>
         <div class="service-card__reserva">
-          <a class="btn btn--sm" href="https://reservas.lifeskincareirapuato.com/lifeskin?servicio=postquirurgico" data-reserva-texto>Reservar en línea</a>
+          <a class="btn btn--sm" href="https://reservas.lifeskincareirapuato.com/lifeskin?servicio=postquirurgico" data-en="Book online">Reservar en línea</a>
         </div>
         <div class="service-card__panel" hidden>
           <p>
@@ -297,7 +298,7 @@
           </div>
 
           <div class="card contact__card">
-            <a class="btn contact__reserva" href="https://reservas.lifeskincareirapuato.com/lifeskin" data-reserva-texto>Reservar en línea</a>
+            <a class="btn contact__reserva" href="https://reservas.lifeskincareirapuato.com/lifeskin" data-en="Book online">Reservar en línea</a>
             <div class="contact__line">
             </div>
             <div class="contact__line">
@@ -321,39 +322,9 @@
       <div class="footer__links">
         <a href="#corporales">Corporales</a>
         <a href="#contact">Reserva</a>
-        <a href="../aviso-de-privacidad.html">Aviso de privacidad</a>
+        <a href="../aviso-de-privacidad.html" data-en="Privacy notice">Aviso de privacidad</a>
       </div>
     </div>
   </footer>
-
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const cards = Array.from(document.querySelectorAll("[data-accordion]"));
-
-      const setOpenState = (card, open) => {
-        const trigger = card.querySelector(".service-card__toggle");
-        const panel = card.querySelector(".service-card__panel");
-
-        card.classList.toggle("is-open", open);
-        trigger.setAttribute("aria-expanded", open ? "true" : "false");
-        panel.hidden = !open;
-      };
-
-      cards.forEach((card, index) => {
-        const trigger = card.querySelector(".service-card__toggle");
-        setOpenState(card, index === 0);
-
-        trigger.addEventListener("click", () => {
-          const isOpen = trigger.getAttribute("aria-expanded") === "true";
-
-          cards.forEach((item) => setOpenState(item, false));
-          if (!isOpen) setOpenState(card, true);
-        });
-      });
-
-      const year = document.getElementById("year");
-      if (year) year.textContent = String(new Date().getFullYear());
-    });
-  </script>
 </body>
 </html>

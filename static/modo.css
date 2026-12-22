@@ -61,12 +61,8 @@
   background: rgba(127, 91, 178, 0.84);
 }
 
-[data-modo="oscuro"] .carousel--reviews .carousel__dots .dot {
-  background: rgba(255, 245, 238, 0.32);
-}
-
-[data-modo="oscuro"] .carousel--reviews .carousel__dots .dot.active {
-  background: var(--purple-500);
+[data-modo="oscuro"] .carousel--reviews .carousel__dots .dot:not(.active) {
+  --punto: rgba(255, 245, 238, 0.32);
 }
 
 [data-modo="oscuro"] .enlace {
