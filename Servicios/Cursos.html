@@ -26,19 +26,21 @@
   <script src="../static/modo.js"></script>
   <script src="../static/fondos.js" defer></script>
     <script src="../Servicios/Cursos.js" defer></script>
+    <script src="../static/idioma.js" defer></script>
+    <script src="../static/tarjetas.js" defer></script>
 </head>
 <body>
 
   <!-- Top Bar -->
   <header class="topbar">
     <div class="container topbar__inner">
-      <a class="brand" href="../index.html#home" aria-label="Life Skin Care Irapuato Home">
+      <a class="brand" href="../index.html#home" aria-label="Life Skin Care Irapuato, inicio" data-en-aria-label="Life Skin Care Irapuato, home">
         <span class="brand__text">Life Skin Care Irapuato</span>
       </a>
 
-      <nav class="nav" aria-label="Primary navigation">
+      <nav class="nav" aria-label="Navegación principal" data-en-aria-label="Main navigation">
         <a href="#contact" class="btn btn--sm">Reserva</a>
-        <label class="sr-only" for="language-select">Selector de idioma</label>
+        <label class="sr-only" for="language-select" data-en="Language selector">Selector de idioma</label>
         <select id="language-select" class="language-select" aria-label="Selector de idioma">
           <option value="es" selected>Español</option>
           <option value="en">English</option>
@@ -57,7 +59,7 @@
           <h1>Formación Profesional</h1>
         </div>
       <div class="page-banner">
-        <img fetchpriority="high" src="../images/Cursos/Masajes.jpeg" alt="Cursos y capacitaciones Life Skin Care Irapuato" width="758" height="1280" style="--proporcion: 758 / 1280" />
+        <img fetchpriority="high" src="../images/Cursos/Masajes.webp" srcset="../images/Cursos/Masajes-600.webp 600w, ../images/Cursos/Masajes.webp 758w" sizes="(max-width: 640px) min(calc(100vw - 20px), 154px), 249px" alt="Cursos y capacitaciones Life Skin Care Irapuato" data-en-alt="Courses and training at Life Skin Care Irapuato" width="758" height="1280" style="--proporcion: 758 / 1280" />
       </div>
       </div>
     </section>
@@ -87,7 +89,7 @@
           <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="true">
               <div class="service-card__top">
-                <div class="service-card__image" data-fondo="../images/Cursos/Masaje_Profesional.jpeg"></div>
+                <div class="service-card__image" data-fondo="../images/Cursos/Masaje_Profesional.webp" style="background-position: top"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Masaje Profesional</span>
                   <h3>Formación integral para terapeutas especializados</h3>
@@ -127,7 +129,7 @@
           <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="false">
               <div class="service-card__top">
-                <div class="service-card__image" data-fondo="../images/Cursos/Drenaje.jpg"></div>
+                <div class="service-card__image" data-fondo="../images/Masajes/Drenaje.webp"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Drenaje Linfático</span>
                   <h3>Formación profesional en bienestar y estética</h3>
@@ -166,7 +168,7 @@
           <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="false">
               <div class="service-card__top">
-                <div class="service-card__image" data-fondo="../images/Cursos/Relajante.jpg"></div>
+                <div class="service-card__image" data-fondo="../images/Masajes/Relajante.webp"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Masaje Relajante</span>
                   <h3>Adéntrate al mundo maravilloso del masaje</h3>
@@ -206,11 +208,11 @@
           <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="false">
               <div class="service-card__top">
-                <div class="service-card__image" data-fondo="../images/Cursos/Lomi.jpg"></div>
+                <div class="service-card__image" data-fondo="../images/Masajes/Lomi.webp"></div>
                 <div class="service-card__summary">
-                  <span class="service-card__eyebrow">Lomi Lomi Nu</span>
+                  <span class="service-card__eyebrow">Lomi Lomi Nui</span>
                   <h3>Aprende el arte del masaje hawaiano</h3>
-                  <p>En Life Skin Care Irapuato ofrecemos un taller de Lomi Lomi Nu, una técnica ancestral originaria de Hawái caracterizada por movimientos largos y fluidos.</p>
+                  <p>En Life Skin Care Irapuato ofrecemos un taller de Lomi Lomi Nui, una técnica ancestral originaria de Hawái caracterizada por movimientos largos y fluidos.</p>
                   <div class="service-card__hint">
                     <span>Ver descripción</span>
                     <span class="service-card__icon" aria-hidden="true">+</span>
@@ -220,11 +222,11 @@
             </button>
             <div class="service-card__panel" hidden>
               <p>
-                En Life Skin Care Irapuato ofrecemos un taller de Lomi Lomi Nu, una técnica ancestral originaria de Hawái que se caracteriza por movimientos largos, fluidos y envolventes que buscan armonizar cuerpo, mente y espíritu. Este taller está diseñado para quienes desean iniciarse en una técnica profunda y transformadora, ideal tanto para principiantes como para terapeutas que buscan ampliar sus conocimientos.
+                En Life Skin Care Irapuato ofrecemos un taller de Lomi Lomi Nui, una técnica ancestral originaria de Hawái que se caracteriza por movimientos largos, fluidos y envolventes que buscan armonizar cuerpo, mente y espíritu. Este taller está diseñado para quienes desean iniciarse en una técnica profunda y transformadora, ideal tanto para principiantes como para terapeutas que buscan ampliar sus conocimientos.
               </p>
               <p class="muted"><strong>¿Qué aprenderás?</strong></p>
               <ul class="checklist">
-                <li>Historia y filosofía del masaje Lomi Lomi Nu.</li>
+                <li>Historia y filosofía del masaje Lomi Lomi Nui.</li>
                 <li>Beneficios físicos y emocionales de la técnica.</li>
                 <li>Indicaciones y contraindicaciones para su aplicación.</li>
                 <li>Movimientos característicos: largos, rítmicos y envolventes.</li>
@@ -246,7 +248,7 @@
           <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="false">
               <div class="service-card__top">
-                <div class="service-card__image" data-fondo="../images/Cursos/Maderoterapia.jpeg"></div>
+                <div class="service-card__image" data-fondo="../images/Cursos/Maderoterapia.webp"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Maderoterapia</span>
                   <h3>Aprende la técnica reductiva y reafirmante más demandada</h3>
@@ -287,7 +289,7 @@
           <article class="service-card service-card--expandable reveal is-visible" data-accordion>
             <button class="service-card__toggle" type="button" aria-expanded="false">
               <div class="service-card__top">
-                <div class="service-card__image" data-fondo="../images/Cursos/Ayurveda.jpg"></div>
+                <div class="service-card__image" data-fondo="../images/Masajes/Ayurveda.webp"></div>
                 <div class="service-card__summary">
                   <span class="service-card__eyebrow">Ayurveda</span>
                   <h3>Formación en la técnica ancestral de la India</h3>
@@ -364,39 +366,9 @@
       <div class="footer__links">
         <a href="#cursos">Cursos</a>
         <a href="#contact">Reserva</a>
-        <a href="../aviso-de-privacidad.html">Aviso de privacidad</a>
+        <a href="../aviso-de-privacidad.html" data-en="Privacy notice">Aviso de privacidad</a>
       </div>
     </div>
   </footer>
-
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const cards = Array.from(document.querySelectorAll("[data-accordion]"));
-
-      const setOpenState = (card, open) => {
-        const trigger = card.querySelector(".service-card__toggle");
-        const panel = card.querySelector(".service-card__panel");
-
-        card.classList.toggle("is-open", open);
-        trigger.setAttribute("aria-expanded", open ? "true" : "false");
-        panel.hidden = !open;
-      };
-
-      cards.forEach((card, index) => {
-        const trigger = card.querySelector(".service-card__toggle");
-        setOpenState(card, index === 0);
-
-        trigger.addEventListener("click", () => {
-          const isOpen = trigger.getAttribute("aria-expanded") === "true";
-
-          cards.forEach((item) => setOpenState(item, false));
-          if (!isOpen) setOpenState(card, true);
-        });
-      });
-
-      const year = document.getElementById("year");
-      if (year) year.textContent = String(new Date().getFullYear());
-    });
-  </script>
 </body>
 </html>

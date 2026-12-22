@@ -360,6 +360,7 @@ img { max-width: 100%; display: block; }
   background-color: rgba(185, 225, 239, 0.36);
   background-size: cover;
   background-position: center;
+  background-origin: border-box; /* la foto llega hasta el borde: si no, ahí se repetía su orilla contraria */
   display: grid;
   place-items: center;
   text-align: center;
@@ -549,22 +550,35 @@ img { max-width: 100%; display: block; }
 .carousel__dots {
   position: absolute;
   left: 50%;
-  bottom: 12px;
+  bottom: 5px;
   transform: translateX(-50%);
   display: flex;
-  gap: 8px;
 }
 
+/* El punto se ve de 10 px, pero el área para tocarlo es de 24 px (antes medía 10 px y, por el relleno propio de los
+   botones, salía ovalado) */
 .carousel__dots .dot {
-  width: 10px;
-  height: 10px;
+  --punto: rgba(255, 255, 255, 0.72);
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
   border: none;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.72);
+  background: none;
   cursor: pointer;
 }
 
-.carousel__dots .dot.active { background: var(--purple-500); }
+.carousel__dots .dot::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--punto);
+}
+
+.carousel__dots .dot.active { --punto: var(--purple-500); }
 
 .carousel--reviews {
   max-width: 920px;
@@ -572,12 +586,12 @@ img { max-width: 100%; display: block; }
 }
 
 /* Sobre la tarjeta blanca de reseñas, los puntos blancos no se veían: café translúcido (el activo sigue morado) */
-.carousel--reviews .carousel__dots .dot { background: rgba(74, 45, 36, 0.22); }
-.carousel--reviews .carousel__dots .dot.active { background: var(--purple-500); }
+.carousel--reviews .carousel__dots .dot:not(.active) { --punto: rgba(74, 45, 36, 0.22); }
 
 .carousel--reviews .carousel__slide {
   min-height: 260px;
-  padding: 36px 52px;
+  /* A los lados, el espacio de las flechas (12 px + 42 px): con 52 px, la izquierda tapaba el principio del texto */
+  padding: 36px 72px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -837,9 +851,7 @@ body.promo-open { overflow: hidden; }
   border-radius: 0;
 }
 
-/* Reserva en línea (reservas.lifeskincareirapuato.com/lifeskin): el botón de cada tratamiento y el del recuadro de contacto */
-.service-card__reserva { padding: 0 14px 14px; }
-.service-card__reserva .btn { width: 100%; }
+/* Reserva en línea (reservas.lifeskincareirapuato.com/lifeskin): el botón del recuadro de contacto */
 .contact__reserva { width: 100%; margin-bottom: 6px; }
 
 /* Popup con una sola promoción (vertical): una columna, sin estirarse */
@@ -857,3 +869,21 @@ body.promo-open { overflow: hidden; }
     width: calc(50% - 9px);
   }
 }
+
+/* Página de «no encontrada» (404.html) */
+.no-encontrada {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 18px;
+  min-height: 62vh;
+  text-align: center;
+}
+
+.no-encontrada h1 {
+  margin: 0;
+  font-size: clamp(1.7rem, 1.15rem + 1.1vw, 2.35rem);
+}
+
+.no-encontrada .lead { max-width: 52ch; }
+.no-encontrada .hero__actions { justify-content: center; }

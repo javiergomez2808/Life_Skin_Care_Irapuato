@@ -96,14 +96,14 @@ document.addEventListener("DOMContentLoaded", () => {
             "Este taller está pensado para quienes desean iniciarse en el masaje relajante con bases sólidas, aprendiendo de manera práctica y profesional en un ambiente de bienestar y cuidado."
         },
         {
-          eyebrow: "Lomi Lomi Nu",
+          eyebrow: "Lomi Lomi Nui",
           title: "Aprende el arte del masaje hawaiano",
           summary:
-            "En Life Skin Care Irapuato ofrecemos un taller de Lomi Lomi Nu, una técnica ancestral originaria de Hawái caracterizada por movimientos largos y fluidos.",
+            "En Life Skin Care Irapuato ofrecemos un taller de Lomi Lomi Nui, una técnica ancestral originaria de Hawái caracterizada por movimientos largos y fluidos.",
           description:
-            "En Life Skin Care Irapuato ofrecemos un taller de Lomi Lomi Nu, una técnica ancestral originaria de Hawái que se caracteriza por movimientos largos, fluidos y envolventes que buscan armonizar cuerpo, mente y espíritu. Este taller está diseñado para quienes desean iniciarse en una técnica profunda y transformadora, ideal tanto para principiantes como para terapeutas que buscan ampliar sus conocimientos.",
+            "En Life Skin Care Irapuato ofrecemos un taller de Lomi Lomi Nui, una técnica ancestral originaria de Hawái que se caracteriza por movimientos largos, fluidos y envolventes que buscan armonizar cuerpo, mente y espíritu. Este taller está diseñado para quienes desean iniciarse en una técnica profunda y transformadora, ideal tanto para principiantes como para terapeutas que buscan ampliar sus conocimientos.",
           consistList: [
-            "Historia y filosofía del masaje Lomi Lomi Nu.",
+            "Historia y filosofía del masaje Lomi Lomi Nui.",
             "Beneficios físicos y emocionales de la técnica.",
             "Indicaciones y contraindicaciones para su aplicación.",
             "Movimientos característicos: largos, rítmicos y envolventes.",
@@ -264,14 +264,14 @@ document.addEventListener("DOMContentLoaded", () => {
             "This workshop is designed for those who want to learn relaxing massage on solid foundations, gaining practical and professional experience in a wellness-focused environment."
         },
         {
-          eyebrow: "Lomi Lomi Nu",
+          eyebrow: "Lomi Lomi Nui",
           title: "Learn the art of Hawaiian massage",
           summary:
-            "Life Skin Care Irapuato offers a Lomi Lomi Nu workshop, an ancestral Hawaiian technique known for its long, flowing and enveloping movements.",
+            "Life Skin Care Irapuato offers a Lomi Lomi Nui workshop, an ancestral Hawaiian technique known for its long, flowing and enveloping movements.",
           description:
-            "Life Skin Care Irapuato offers a Lomi Lomi Nu workshop, an ancestral Hawaiian technique characterized by long, flowing and enveloping movements that seek to harmonize body, mind and spirit. This workshop is designed for those who wish to learn a deep and transformative technique, ideal for both beginners and therapists looking to expand their knowledge.",
+            "Life Skin Care Irapuato offers a Lomi Lomi Nui workshop, an ancestral Hawaiian technique characterized by long, flowing and enveloping movements that seek to harmonize body, mind and spirit. This workshop is designed for those who wish to learn a deep and transformative technique, ideal for both beginners and therapists looking to expand their knowledge.",
           consistList: [
-            "History and philosophy of Lomi Lomi Nu massage.",
+            "History and philosophy of Lomi Lomi Nui massage.",
             "Physical and emotional benefits of the technique.",
             "Indications and contraindications for its application.",
             "Characteristic movements: long, rhythmic and enveloping.",

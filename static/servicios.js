@@ -101,7 +101,7 @@
     var whatsapp = document.querySelector('a[href^="https://wa.me/"]:not([data-sitio-valoracion])');
     if (!boton || !whatsapp) return;
     var t = TEXTOS[lang];
-    boton.removeAttribute("data-reserva-texto"); // static/reserva.js ya no le pone «Reservar en línea»
+    boton.removeAttribute("data-en"); // static/idioma.js ya no le pone «Reservar en línea»
     boton.setAttribute("data-sitio-valoracion", "");
     boton.href = whatsapp.href.split("?")[0] + "?text=" + encodeURIComponent(t.mensaje + s.nombre);
     boton.target = "_blank";
@@ -183,7 +183,6 @@
     var boton = el("a", "btn btn--sm");
     if (s.en_linea) {
       boton.href = RESERVA + "?servicio=" + encodeURIComponent(s.clave);
-      boton.setAttribute("data-reserva-texto", "");
     } else {
       // Solo se agenda en recepción: el WhatsApp de la página
       var whatsapp = document.querySelector('a[href^="https://wa.me/"]');

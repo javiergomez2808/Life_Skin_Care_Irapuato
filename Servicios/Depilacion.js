@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", () => {
             "Rostro: $500 | Bozo: $200 | Axilas: $500",
             "Brazo: $650 | Bikini: $500 | Brasileño: $650",
             "Pierna Completa: $1,300 | Media Pierna: $650",
-            "Intergluteo: $650 | Gluteo: $750",
+            "Interglúteo: $650 | Glúteo: $750",
             "Espalda: $600 – $800 | Pecho: $600 – $750"
           ],
           priceNote: "Precio por sesión. Pregunta por paquetes con descuento.",

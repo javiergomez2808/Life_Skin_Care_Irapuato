@@ -26,7 +26,8 @@
   <script src="../static/modo.js"></script>
   <script src="../static/fondos.js" defer></script>
   <script src="../Servicios/Tatuajes.js" defer></script>
-    <script src="../static/reserva.js" defer></script>
+    <script src="../static/idioma.js" defer></script>
+    <script src="../static/tarjetas.js" defer></script>
     <script src="../static/servicios.js" defer></script>
 </head>
 <body>
@@ -34,13 +35,13 @@
   <!-- Top Bar -->
   <header class="topbar">
     <div class="container topbar__inner">
-      <a class="brand" href="../index.html#home" aria-label="Life Skin Care Irapuato Home">
+      <a class="brand" href="../index.html#home" aria-label="Life Skin Care Irapuato, inicio" data-en-aria-label="Life Skin Care Irapuato, home">
         <span class="brand__text">Life Skin Care Irapuato</span>
       </a>
 
-      <nav class="nav" aria-label="Primary navigation">
+      <nav class="nav" aria-label="Navegación principal" data-en-aria-label="Main navigation">
         <a href="https://reservas.lifeskincareirapuato.com/lifeskin" class="btn btn--sm">Reserva</a>
-        <label class="sr-only" for="language-select">Selector de idioma</label>
+        <label class="sr-only" for="language-select" data-en="Language selector">Selector de idioma</label>
         <select id="language-select" class="language-select" aria-label="Selector de idioma">
           <option value="es" selected>Español</option>
           <option value="en">English</option>
@@ -59,7 +60,7 @@
           <h1>Eliminación de Tatuajes</h1>
         </div>
         <div class="page-banner">
-          <img fetchpriority="high" src="../images/Depilacion/Tatuajes.jpg" alt="Eliminación de tatuajes con láser" width="1100" height="618" style="--proporcion: 1100 / 618">
+          <img fetchpriority="high" src="../images/Depilacion/Tatuajes.webp" srcset="../images/Depilacion/Tatuajes-600.webp 600w, ../images/Depilacion/Tatuajes.webp 1100w" sizes="(max-width: 640px) min(calc(100vw - 20px), 463px), 748px" alt="Eliminación de tatuajes con láser" data-en-alt="Laser tattoo removal" width="1100" height="618" style="--proporcion: 1100 / 618">
         </div>
       </div>
     </section>
@@ -88,7 +89,7 @@
 <article class="service-card service-card--expandable reveal is-visible" data-accordion>
   <button class="service-card__toggle" type="button" aria-expanded="false">
     <div class="service-card__top">
-      <div class="service-card__image" data-fondo="../images/Depilacion/Tatuajes.jpg"></div>
+      <div class="service-card__image" data-fondo="../images/Depilacion/Tatuajes.webp"></div>
       <div class="service-card__summary">
         <span class="service-card__eyebrow">Eliminación de Tatuajes</span>
         <h3>Tecnología láser para una piel renovada</h3>
@@ -102,7 +103,7 @@
     </div>
   </button>
   <div class="service-card__reserva">
-    <a class="btn btn--sm" href="https://reservas.lifeskincareirapuato.com/lifeskin?servicio=tatuajes" data-reserva-texto>Reservar en línea</a>
+    <a class="btn btn--sm" href="https://reservas.lifeskincareirapuato.com/lifeskin?servicio=tatuajes" data-en="Book online">Reservar en línea</a>
   </div>
 
   <div class="service-card__panel" hidden>
@@ -141,7 +142,7 @@
           </div>
 
           <div class="card contact__card">
-            <a class="btn contact__reserva" href="https://reservas.lifeskincareirapuato.com/lifeskin" data-reserva-texto>Reservar en línea</a>
+            <a class="btn contact__reserva" href="https://reservas.lifeskincareirapuato.com/lifeskin" data-en="Book online">Reservar en línea</a>
             <div class="contact__line"></div>
             <div class="contact__line">
               <strong>WhatsApp:</strong>
@@ -164,37 +165,9 @@
       <div class="footer__links">
         <a href="#tatuajes">Tatuajes</a>
         <a href="#contact">Reserva</a>
-        <a href="../aviso-de-privacidad.html">Aviso de privacidad</a>
+        <a href="../aviso-de-privacidad.html" data-en="Privacy notice">Aviso de privacidad</a>
       </div>
     </div>
   </footer>
-
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const cards = Array.from(document.querySelectorAll("[data-accordion]"));
-
-      const setOpenState = (card, open) => {
-        const trigger = card.querySelector(".service-card__toggle");
-        const panel = card.querySelector(".service-card__panel");
-        card.classList.toggle("is-open", open);
-        trigger.setAttribute("aria-expanded", open ? "true" : "false");
-        panel.hidden = !open;
-      };
-
-      cards.forEach((card, index) => {
-        const trigger = card.querySelector(".service-card__toggle");
-        setOpenState(card, index === 0);
-
-        trigger.addEventListener("click", () => {
-          const isOpen = trigger.getAttribute("aria-expanded") === "true";
-          cards.forEach((item) => setOpenState(item, false));
-          if (!isOpen) setOpenState(card, true);
-        });
-      });
-
-      const year = document.getElementById("year");
-      if (year) year.textContent = String(new Date().getFullYear());
-    });
-  </script>
 </body>
 </html>
