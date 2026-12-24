@@ -1,23 +1,15 @@
 :root {
-  --brown-950: #2f1b15;
   --brown-900: #4a2d24;
   --brown-700: #6b4336;
-  --brown-500: #8f6252;
-  --brown-300: #c59c88;
 
   --white-100: #fffdf9;
-  --white-200: #f6eee8;
 
-  --sky-400: #7ec6dd;
-  --sky-300: #b9e1ef;
 
   --purple-500: #7f5bb2;
-  --purple-300: #b49ed5;
 
   --text: #2e1d17;
   --muted: #6e5348;
   --line: rgba(74, 45, 36, 0.18);
-  --focus-ring: rgba(127, 91, 178, 0.32);
 
   --shadow-soft: 0 16px 38px rgba(47, 27, 21, 0.2);
   --radius: 16px;
@@ -408,6 +400,11 @@ img { max-width: 100%; display: block; }
   align-items: start;
 }
 
+/* Con un solo tratamiento, a todo el ancho; al llegar más desde la app, dos columnas */
+.service-cards > .service-card:only-child {
+  grid-column: 1 / -1;
+}
+
 .service-card--expandable {
   overflow: hidden;
   padding: 0;
@@ -513,7 +510,7 @@ img { max-width: 100%; display: block; }
 .service-card__panel {
   display: grid;
   gap: 14px;
-  padding: 0 18px 18px;
+  padding: 18px;
   border-top: 1px solid var(--line);
 }
 
@@ -558,7 +555,7 @@ img { max-width: 100%; display: block; }
   }
 
   .service-card__panel {
-    padding: 0 14px 14px;
+    padding: 14px;
   }
 }
 
