@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/jpeg" href="../../images/icono.jpg" />
+  <title>Life Skin Care Irapuato | Spa, Masajes y Tratamientos Estéticos en Irapuato, Gto.</title>
+  <meta name="description" content="Spa y centro de bienestar en Irapuato, Guanajuato. Masajes relajantes y terapéuticos, limpiezas faciales, tratamientos corporales reductivos, depilación láser y cursos profesionales. ¡Reserva hoy!" />
+  <!-- Propuesta de rediseño: que no la muestren los buscadores -->
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="stylesheet" href="estilos.css" />
+  <!-- El mismo JavaScript del sitio actual, sin cambios -->
+  <script src="../../static/modo.js"></script>
+  <script src="../../static/fondos.js" defer></script>
+  <script src="../../index.js" defer></script>
+  <script src="../../static/idioma.js" defer></script>
+  <script src="../previa.js" defer></script>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#home" aria-label="Life Skin Care Irapuato, inicio" data-en-aria-label="Life Skin Care Irapuato, home">
+        <img class="brand__logo" src="../../images/life_skin_care_color.jpg" alt="" width="624" height="623" />
+        <span class="brand__text">Life Skin Care Irapuato</span>
+      </a>
+      <nav class="nav nav--secciones" aria-label="Navegación principal" data-en-aria-label="Main navigation">
+        <a href="#services">Servicios</a>
+        <a href="#about">Acerca de Nosotros</a>
+        <a href="#reviews">Reseñas</a>
+        <a href="#cursos">Cursos</a>
+      </nav>
+      <div class="nav nav--rapida">
+        <a href="https://reservas.lifeskincareirapuato.com/lifeskin" class="btn btn--sm" data-reserva>Reserva</a>
+        <label class="sr-only" for="language-select" data-en="Language selector">Selector de idioma</label>
+        <select id="language-select" class="language-select" aria-label="Selector de idioma">
+          <option value="es" selected>Español</option>
+          <option value="en">English</option>
+        </select>
+        <button type="button" class="modo-boton" data-modo-boton></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero section--dark">
+      <div class="container hero__inner">
+        <div class="hero__texto">
+          <p class="pill">Amamos Cuidar Tu Piel</p>
+          <h1>Life Skin Care Irapuato</h1>
+          <p class="lead">Masajes terapéuticos, tratamientos faciales, tratamientos corporales y paquetes de spa diseñados para ayudarte a relajarte y sentirte de maravilla.</p>
+          <div class="hero__actions">
+            <a class="btn" href="https://reservas.lifeskincareirapuato.com/lifeskin" data-reserva>Reserva con nosotros</a>
+            <a class="btn btn--ghost" href="#services">Explora nuestros Servicios</a>
+            <a class="btn btn--wa" href="https://wa.me/524621059586" target="_blank" rel="noopener" data-en="Message us on WhatsApp">Escríbenos por WhatsApp</a>
+          </div>
+          <div class="hero__stats" role="list">
+          <div class="stat" role="listitem">
+            <span class="stat__num">4.9★</span>
+            <span class="stat__label">Calificación</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat__num">4</span>
+            <span class="stat__label">Especialistas</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat__num">6</span>
+            <span class="stat__label">Días Abiertos</span>
+          </div>
+        </div>
+        </div>
+        <div class="carousel carousel--hero" data-carousel role="group" aria-label="Galería de imágenes del spa">
+          <div class="carousel__track">
+            <div class="carousel__slide">
+             <a href="./Servicios/Faciales.html"> 
+              <img src="../../images/Carrusel_inicio/Aparatologia.webp" srcset="../../images/Carrusel_inicio/Aparatologia-600.webp 600w, ../../images/Carrusel_inicio/Aparatologia.webp 1100w" sizes="(min-width: 1024px) 480px, calc(100vw - 40px)" fetchpriority="high" alt="Área de aparatología" data-en-alt="Facial equipment area" width="1100" height="1237" />
+            </a>
+            </div>
+            <div class="carousel__slide">
+              <a href="./Servicios/Faciales.html">
+                <img src="../../images/Carrusel_inicio/Faciales.webp" srcset="../../images/Carrusel_inicio/Faciales-600.webp 600w, ../../images/Carrusel_inicio/Faciales.webp 1100w" sizes="(min-width: 1024px) 480px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Cabina de tratamientos faciales" data-en-alt="Facial treatment room" width="1100" height="1237" />
+            </a>
+              </div>
+            <div class="carousel__slide">
+             <a href="../../Servicios/Masajes.html">
+               <img src="../../images/Carrusel_inicio/Masaje_relajante.webp" srcset="../../images/Carrusel_inicio/Masaje_relajante-600.webp 600w, ../../images/Carrusel_inicio/Masaje_relajante.webp 1100w" sizes="(min-width: 1024px) 480px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Espacio de masaje relajante" data-en-alt="Relaxing massage room" width="1100" height="1237" />
+            </a>
+              </div>
+            <div class="carousel__slide">
+            <a href="../../templates/Productos.html"  >
+            <img src="../../images/Carrusel_inicio/Nuestros_productos.webp" srcset="../../images/Carrusel_inicio/Nuestros_productos-600.webp 600w, ../../images/Carrusel_inicio/Nuestros_productos.webp 1100w" sizes="(min-width: 1024px) 480px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Productos de spa" data-en-alt="Spa products" width="1100" height="1237" />
+            </a>
+            </div>
+          </div>
+
+          <button class="carousel__btn prev" type="button" aria-label="Imagen anterior">‹</button>
+          <button class="carousel__btn next" type="button" aria-label="Imagen siguiente">›</button>
+
+          <div class="carousel__dots" role="group" aria-label="Seleccionar imagen">
+            <button class="dot active" type="button" aria-label="Imagen 1" data-en-aria-label="Image 1"></button>
+            <button class="dot" type="button" aria-label="Imagen 2" data-en-aria-label="Image 2"></button>
+            <button class="dot" type="button" aria-label="Imagen 3" data-en-aria-label="Image 3"></button>
+            <button class="dot" type="button" aria-label="Imagen 4" data-en-aria-label="Image 4"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section--cream">
+      <div class="container">
+        <div class="section__head">
+          <h2>Nuestros Servicios</h2>
+          <p class="muted" data-en="Choose the treatment your body and mind need today.">Elige el tratamiento que tu cuerpo y mente necesitan hoy.</p>
+        </div>
+        <div class="services-grid">
+          <a class="service-card reveal" href="./Servicios/Masajes.html">
+            <div class="service-card__media foto foto--relajante" data-fondo="../../images/Masajes/Relajante.webp"></div>
+            <div class="service-card__texto">
+              <h3>Masajes</h3>
+            </div>
+          </a>
+          <a class="service-card reveal" href="./Servicios/Faciales.html">
+            <div class="service-card__media foto foto--aparatos" data-fondo="../../images/Faciales/Aparatos.webp"></div>
+            <div class="service-card__texto">
+              <h3>Faciales</h3>
+            </div>
+          </a>
+          <a class="service-card reveal" href="./Servicios/Corporales.html">
+            <div class="service-card__media foto foto--reductivo" data-fondo="../../images/Corporales/Reductivo.webp"></div>
+            <div class="service-card__texto">
+              <h3>Corporales</h3>
+            </div>
+          </a>
+          <a class="service-card reveal" href="./Servicios/Depilacion.html">
+            <div class="service-card__media foto foto--depilacion" data-fondo="../../images/Depilacion/Depilacion.webp"></div>
+            <div class="service-card__texto">
+              <h3>Depilación Láser Soprano Titanium</h3>
+            </div>
+          </a>
+          <a class="service-card reveal" href="./Servicios/Tatuajes.html">
+            <div class="service-card__media foto foto--tatuajes" data-fondo="../../images/Depilacion/Tatuajes.webp"></div>
+            <div class="service-card__texto">
+              <h3>Eliminación de Tatuajes</h3>
+            </div>
+          </a>
+          <a class="service-card reveal" href="./Servicios/OtrosServicios.html">
+            <div class="service-card__media foto foto--verrugas" data-fondo="../../images/Otros_Servicios/Verrugas.webp"></div>
+            <div class="service-card__texto">
+              <h3>Otros Servicios</h3>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section section--light">
+      <div class="container">
+        <div class="section__head">
+          <h2>Reseñas</h2>
+          <p class="muted">Lo que dicen nuestros clientes sobre su experiencia en Life Skin Care Irapuato.</p>
+        </div>
+        <div class="carousel carousel--reviews" data-carousel role="group" aria-label="Reseñas de clientes">
+          <div class="carousel__track" lang="es">
+            <article class="carousel__slide review-slide">
+              <p>"Excelente atención y súper profesional. Salí completamente relajada."</p>
+              <h3>María G.</h3>
+            </article>
+            <article class="carousel__slide review-slide">
+              <p>"El masaje descontracturante fue justo lo que necesitaba. Muy recomendado."</p>
+              <h3>Carlos R.</h3>
+            </article>
+            <article class="carousel__slide review-slide">
+              <p>"Mi piel mejoró mucho con los faciales. El personal explica todo con detalle."</p>
+              <h3>Andrea L.</h3>
+            </article>
+            <article class="carousel__slide review-slide">
+              <p>"Instalaciones limpias, ambiente tranquilo y trato muy amable."</p>
+              <h3>Fernanda T.</h3>
+            </article>
+            <article class="carousel__slide review-slide">
+              <p>"Tomé un paquete y valió totalmente la pena. Regresaré pronto."</p>
+              <h3>Jorge M.</h3>
+            </article>
+            <article class="carousel__slide review-slide">
+              <p>"Me encantó la puntualidad y la calidad del servicio. Todo perfecto."</p>
+              <h3>Sofía C.</h3>
+            </article>
+            <article class="carousel__slide review-slide">
+              <p>"El tratamiento corporal fue una gran experiencia. Me sentí renovada."</p>
+              <h3>Paola V.</h3>
+            </article>
+            <article class="carousel__slide review-slide">
+              <p>"Profesionales muy atentos. El lugar transmite mucha paz."</p>
+              <h3>Ricardo H.</h3>
+            </article>
+            <article class="carousel__slide review-slide">
+              <p>"Desde la primera cita noté resultados. Excelente calidad en todo."</p>
+              <h3>Daniela P.</h3>
+            </article>
+            <article class="carousel__slide review-slide">
+              <p>"Sin duda uno de los mejores spas en Irapuato. Muy buena experiencia."</p>
+              <h3>Luisa N.</h3>
+            </article>
+          </div>
+
+          <button class="carousel__btn prev" type="button" aria-label="Reseña anterior">‹</button>
+          <button class="carousel__btn next" type="button" aria-label="Siguiente reseña">›</button>
+
+          <div class="carousel__dots" role="group" aria-label="Seleccionar reseña">
+            <button class="dot active" type="button" aria-label="Reseña 1" data-en-aria-label="Review 1"></button>
+            <button class="dot" type="button" aria-label="Reseña 2" data-en-aria-label="Review 2"></button>
+            <button class="dot" type="button" aria-label="Reseña 3" data-en-aria-label="Review 3"></button>
+            <button class="dot" type="button" aria-label="Reseña 4" data-en-aria-label="Review 4"></button>
+            <button class="dot" type="button" aria-label="Reseña 5" data-en-aria-label="Review 5"></button>
+            <button class="dot" type="button" aria-label="Reseña 6" data-en-aria-label="Review 6"></button>
+            <button class="dot" type="button" aria-label="Reseña 7" data-en-aria-label="Review 7"></button>
+            <button class="dot" type="button" aria-label="Reseña 8" data-en-aria-label="Review 8"></button>
+            <button class="dot" type="button" aria-label="Reseña 9" data-en-aria-label="Review 9"></button>
+            <button class="dot" type="button" aria-label="Reseña 10" data-en-aria-label="Review 10"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cursos" class="section section--dark">
+      <div class="container cursos">
+        <div class="section__head">
+          <h2>Cursos</h2>
+          <p class="muted">Capacítate con nosotros.</p>
+          <p class="cursos__texto" data-en="Certified Professional Massage course: moxibustion, cupping, neuromuscular taping, visceral massage, lymphatic drainage and cranial massage.">Curso de Masaje Profesional con certificación: moxibustión, ventosas, vendaje neuromuscular, masaje visceral, drenaje linfático y masaje craneal.</p>
+          <a class="enlace" href="../../Servicios/Cursos.html" data-en="See courses">Ver cursos</a>
+        </div>
+        <div class="carousel carousel--courses" data-carousel role="group" aria-label="Galería de cursos">
+          <div class="carousel__track">
+            <div class="carousel__slide">
+              <a href="../../Servicios/Cursos.html">
+                <img src="../../images/Cursos/Masaje_Profesional.webp" srcset="../../images/Cursos/Masaje_Profesional-600.webp 600w, ../../images/Cursos/Masaje_Profesional.webp 1100w" sizes="(min-width: 981px) 420px, calc(100vw - 40px)" loading="lazy" decoding="async" alt="Curso de Masaje Profesional con certificación: moxibustión, ventosas, vendaje neuromuscular, masaje visceral, drenaje linfático y masaje craneal" data-en-alt="Certified Professional Massage course: moxibustion, cupping, neuromuscular taping, visceral massage, lymphatic drainage and cranial massage" width="1138" height="1280" />
+              </a>
+            </div>
+          </div>
+
+          <button class="carousel__btn prev" type="button" aria-label="Curso anterior">‹</button>
+          <button class="carousel__btn next" type="button" aria-label="Curso siguiente">›</button>
+
+          <div class="carousel__dots" role="group" aria-label="Seleccionar curso">
+            <button class="dot active" type="button" aria-label="Curso 1" data-en-aria-label="Course 1"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section--cream">
+      <div class="container">
+          <div class="section__head">
+            <h2>Acerca de Life Skin Care</h2>
+            <p class="muted">Somos un grupo de profesionistas en diversas áreas que nos preocupamos por cuidar a nuestros pacientes en cada una de nuestras áreas brindando servicio y profesionalismo para su bienestar.</p>
+          </div>
+          <div class="highlights">
+            <div class="highlight">
+              <h3>Cuidado Profesional</h3>
+              <p>Especialistas capacitados y con vasta experiencia en el cuidado de tu cuerpo y bienestar.</p>
+            </div>
+            <div class="highlight">
+              <h3>Limpieza + Productos Amigables</h3>
+              <p>Fórmulas respetuosas con la piel, libres de irritantes agresivos siempre que sea posible.</p>
+              <a class="enlace" href="../../templates/Productos.html" data-en="Our products">Nuestros productos</a>
+            </div>
+            <div class="highlight">
+              <h3>Espacios Relajantes</h3>
+              <p>Iluminación suave y habitaciones tranquilas diseñadas para relajarse.</p>
+            </div>
+          </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section--dark">
+      <div class="container">
+          <div class="section__head">
+            <h2>Reserva con nosotros</h2>
+            <p class="muted">Reserva en línea en un par de minutos: eliges el tratamiento, el día y la hora. Si prefieres, escríbenos por WhatsApp.</p>
+          </div>
+        <div class="datos">
+          <div class="card contact__card">
+            <a class="btn contact__reserva" href="https://reservas.lifeskincareirapuato.com/lifeskin" data-en="Book online">Reservar en línea</a>
+            <a class="contact__line" href="https://wa.me/524621059586" target="_blank" rel="noopener"><strong>WhatsApp:</strong> <span>+52 462 105 9586</span></a>
+            <p class="muted small">Incluye el servicio, la fecha y la hora que prefieres al ponerte en contacto con nosotros.</p>
+          </div>
+          <div class="card hours">
+            <h3>Horario</h3>
+            <ul class="hours__list">
+              <li><span>Lunes-Viernes</span><span>10:00 AM - 8:00 PM</span></li>
+              <li><span>Sábados</span><span>10:00 AM - 02:00 PM</span></li>
+              <li><span>Domingos</span><span>Cerrado</span></li>
+            </ul>
+          </div>
+          <div class="card ubicacion">
+            <h3 data-en="Location">Ubicación</h3>
+            <address>Blvd. Manuel Gómez Morín 3631, Col. Las Eras, 36640 Irapuato, Gto.</address>
+            <a class="enlace" href="https://maps.app.goo.gl/B1ajuZRNjHfoUyRd9" target="_blank" rel="noopener" data-en="Open in Google Maps">Ver en Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="promo-popup" id="promoPopup" role="dialog" aria-modal="true" aria-labelledby="promoPopupTitle" hidden>
+    <div class="promo-popup__overlay" data-promo-close></div>
+    <div class="promo-popup__dialog">
+      <button class="promo-popup__close" type="button" aria-label="Cerrar promociones" data-promo-close>&times;</button>
+      <h2 class="promo-popup__title" id="promoPopupTitle">Promociones</h2>
+      <p class="promo-popup__subtitle">Aprovecha nuestras promociones. Haz clic para agendar tu cita.</p>
+      <div class="promo-popup__grid" data-promos></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Life Skin Care Irapuato. <span id="footer-rights">Todos los derechos reservados.</span></p>
+      <div class="footer__links">
+        <a href="#services">Servicios</a>
+        <a href="#contact">Reserva</a>
+        <a href="../../aviso-de-privacidad.html">Aviso de privacidad</a>
+      </div>
+    </div>
+    <nav class="barra-movil" aria-label="Reserva y contacto" data-en-aria-label="Book and contact">
+      <a class="btn" href="https://reservas.lifeskincareirapuato.com/lifeskin" data-en="Book online">Reservar en línea</a>
+      <a class="btn btn--wa" href="https://wa.me/524621059586" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const carousels = Array.from(document.querySelectorAll('[data-carousel]'));
+
+      carousels.forEach((carousel) => {
+        const track = carousel.querySelector('.carousel__track');
+        const slides = Array.from(carousel.querySelectorAll('.carousel__slide'));
+        const nextBtn = carousel.querySelector('.carousel__btn.next');
+        const prevBtn = carousel.querySelector('.carousel__btn.prev');
+        const dots = Array.from(carousel.querySelectorAll('.dot'));
+
+        if (!track || !slides.length) return;
+        carousel.classList.toggle('carousel--una', slides.length === 1);
+
+        let index = 0;
+        let autoplayId;
+        const autoplayDelay = 5000;
+
+        const updateCarousel = () => {
+          track.style.transform = `translateX(-${index * 100}%)`;
+          // Las que no se ven quedan fuera del teclado y de los lectores de pantalla: con Tab se llegaba a una foto
+          // oculta, el navegador la acercaba y el carrusel quedaba con dos fotos a medias
+          slides.forEach((slide, i) => { slide.inert = i !== index; });
+          dots.forEach((dot, i) => {
+            dot.classList.toggle('active', i === index);
+            if (i === index) dot.setAttribute('aria-current', 'true');
+            else dot.removeAttribute('aria-current');
+          });
+        };
+
+        const nextSlide = () => {
+          index = (index + 1) % slides.length;
+          updateCarousel();
+        };
+
+        const prevSlide = () => {
+          index = (index - 1 + slides.length) % slides.length;
+          updateCarousel();
+        };
+
+        // Avanza solo cada 5 s, salvo si la persona pidió menos movimiento (ajuste del celular o la computadora), si la
+        // pestaña no se ve o mientras tiene el ratón o el foco encima (para leer con calma)
+        const sinMovimiento = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        let encima = false;
+        const stopAutoplay = () => clearInterval(autoplayId);
+        const startAutoplay = () => {
+          stopAutoplay();
+          if (sinMovimiento || encima || document.hidden || slides.length < 2) return;
+          autoplayId = setInterval(nextSlide, autoplayDelay);
+        };
+        document.addEventListener('visibilitychange', startAutoplay);
+        carousel.addEventListener('mouseenter', () => { encima = true; stopAutoplay(); });
+        carousel.addEventListener('mouseleave', () => { encima = false; startAutoplay(); });
+        carousel.addEventListener('focusin', () => { encima = true; stopAutoplay(); });
+        carousel.addEventListener('focusout', () => { encima = false; startAutoplay(); });
+
+        if (nextBtn) {
+          nextBtn.addEventListener('click', () => {
+            nextSlide();
+            startAutoplay();
+          });
+        }
+
+        if (prevBtn) {
+          prevBtn.addEventListener('click', () => {
+            prevSlide();
+            startAutoplay();
+          });
+        }
+
+        dots.forEach((dot, i) => {
+          dot.addEventListener('click', () => {
+            index = i;
+            updateCarousel();
+            startAutoplay();
+          });
+        });
+
+        // Deslizar con el dedo a la izquierda o a la derecha (el desplazamiento vertical sigue siendo de la página)
+        let toqueX = null;
+        let toqueY = null;
+        track.addEventListener('touchstart', (e) => {
+          toqueX = e.touches[0].clientX;
+          toqueY = e.touches[0].clientY;
+        }, { passive: true });
+        track.addEventListener('touchend', (e) => {
+          if (toqueX === null) return;
+          const dx = e.changedTouches[0].clientX - toqueX;
+          const dy = e.changedTouches[0].clientY - toqueY;
+          toqueX = null;
+          if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy)) return;
+          if (dx < 0) nextSlide();
+          else prevSlide();
+          startAutoplay();
+        }, { passive: true });
+
+        // El carrusel nunca se desplaza por dentro (buscar en la página también podría moverlo)
+        carousel.addEventListener('scroll', () => { carousel.scrollLeft = 0; });
+
+        updateCarousel();
+        startAutoplay();
+      });
+
+      // Las fotos de los carruseles que no se ven al abrir (las siguientes de la portada y las de los cursos) se piden
+      // cuando la página terminó de cargar y el carrusel está cerca de la pantalla: así la primera foto llega antes
+      const cargarFotos = (carousel) => carousel.querySelectorAll('img[loading="lazy"]').forEach((img) => { img.loading = 'eager'; });
+      const alCargar = () => {
+        if (!('IntersectionObserver' in window)) return carousels.forEach(cargarFotos);
+        const cerca = new IntersectionObserver((entradas) => entradas.forEach((e) => {
+          if (!e.isIntersecting) return;
+          cerca.unobserve(e.target);
+          cargarFotos(e.target);
+        }), { rootMargin: '300px 0px' });
+        carousels.forEach((c) => cerca.observe(c));
+      };
+      if (document.readyState === 'complete') alCargar();
+      else window.addEventListener('load', alCargar);
+
+      const revealItems = Array.from(document.querySelectorAll('.reveal'));
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.2 });
+
+        revealItems.forEach((item) => observer.observe(item));
+      } else {
+        revealItems.forEach((item) => item.classList.add('is-visible'));
+      }
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Promociones del pop-up, desde la base de la app (Supabase). La dirección y la llave son PÚBLICAS por diseño
+      // (las mismas de la página de reserva): lo que protege los datos son las reglas de la base. La llave secreta
+      // nunca va aquí. La base entrega solo las vigentes de hoy, hasta las que eligió la dueña (máximo 4).
+      const SUPABASE_URL = 'https://bedqyqlsyfjfsfkzstpa.supabase.co';
+      const SUPABASE_LLAVE = 'sb_publishable_oOvzM7VYhoJc4hn7LArzrw_In2d0ZOE';
+      async function cargarPromociones(popup) {
+        const r = await fetch(`${SUPABASE_URL}/rest/v1/rpc/sitio_promociones`, {
+          method: 'POST',
+          headers: { apikey: SUPABASE_LLAVE, 'content-type': 'application/json' },
+          body: JSON.stringify({ p_slug: 'lifeskin' }),
+        });
+        if (!r.ok) return false;
+        const datos = await r.json();
+        const promos = datos && datos.activo && Array.isArray(datos.promociones) ? datos.promociones.slice(0, 4) : [];
+        if (!promos.length) return false;
+        // Al tocar una: la reserva en línea (la misma del botón «Reserva») o WhatsApp con el mensaje escrito
+        const reserva = (document.querySelector('a[data-reserva]') || {}).href || 'https://reservas.lifeskincareirapuato.com/lifeskin';
+        const whatsapp = String(datos.whatsapp || '').replace(/\D/g, '');
+        const grid = popup.querySelector('[data-promos]');
+        grid.classList.toggle('promo-popup__grid--una', promos.length === 1);
+        grid.replaceChildren(...promos.map((p) => {
+          const a = document.createElement('a');
+          a.className = 'promo-popup__item';
+          if (p.enlace === 'whatsapp' && whatsapp) {
+            const texto = p.tipo === 'curso' ? `Hola, quiero apartar mi lugar en el curso «${p.titulo}».` : `Hola, me interesa la promoción «${p.titulo}».`;
+            a.href = `https://wa.me/${whatsapp}?text=${encodeURIComponent(texto)}`;
+            a.target = '_blank';
+            a.rel = 'noopener';
+          } else {
+            a.href = reserva;
+          }
+          const img = document.createElement('img');
+          img.src = `${SUPABASE_URL}/storage/v1/object/public/promociones/${String(p.imagen).split('/').map(encodeURIComponent).join('/')}`;
+          img.alt = p.titulo;
+          img.width = p.ancho;
+          img.height = p.alto;
+          img.decoding = 'async';
+          img.loading = 'lazy'; // no se pide mientras el pop-up está oculto (ver abajo: se pide al terminar de cargar)
+          a.appendChild(img);
+          return a;
+        }));
+        return true;
+      }
+
+      // Popup de promociones (aparece a los 5 segundos, si hay promociones vigentes). Sale una vez por visita: si ya
+      // salió en esta pestaña, al volver al inicio ya no se repite.
+      const promoPopup = document.getElementById('promoPopup');
+      const CLAVE_PROMOS = 'promosVistas';
+      const yaSalio = () => { try { return sessionStorage.getItem(CLAVE_PROMOS) === '1'; } catch { return false; } };
+      if (promoPopup && !yaSalio()) {
+        let antes = null; // lo que tenía el foco: ahí regresa al cerrar
+        // Con el pop-up abierto, lo de atrás queda fuera del teclado y de los lectores de pantalla
+        const fondo = document.querySelectorAll('body > header, body > main, body > footer');
+        const openPopup = () => {
+          antes = document.activeElement;
+          promoPopup.hidden = false;
+          document.body.classList.add('promo-open');
+          fondo.forEach((el) => { el.inert = true; });
+          promoPopup.querySelector('.promo-popup__close')?.focus();
+          try { sessionStorage.setItem(CLAVE_PROMOS, '1'); } catch { /* sin almacenamiento: puede volver a salir */ }
+        };
+        const closePopup = () => {
+          promoPopup.hidden = true;
+          document.body.classList.remove('promo-open');
+          fondo.forEach((el) => { el.inert = false; });
+          if (antes && typeof antes.focus === 'function') antes.focus();
+        };
+
+        // Las promociones las decide la dueña en la app; si no hay o no responde, el pop-up no aparece
+        cargarPromociones(promoPopup)
+          .then((hay) => {
+            if (!hay) return;
+            // La foto de la promoción se pide cuando la página ya cargó (antes competía con la primera foto del inicio)
+            const precargar = () => promoPopup.querySelectorAll('img[loading="lazy"]').forEach((img) => { img.loading = 'eager'; });
+            if (document.readyState === 'complete') precargar();
+            else window.addEventListener('load', precargar);
+            setTimeout(openPopup, 5000);
+          })
+          .catch(() => {});
+
+        promoPopup.querySelectorAll('[data-promo-close]').forEach((el) => {
+          el.addEventListener('click', closePopup);
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && !promoPopup.hidden) closePopup();
+        });
+      }
+    });
+  </script>
+</body>
+</html>

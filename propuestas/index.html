@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/jpeg" href="../images/icono.jpg" />
+  <title>Propuestas de rediseño | Life Skin Care Irapuato</title>
+  <style>
+    :root { --texto: #1f2a29; --gris: #56615f; --linea: #d5dbd9; --fondo: #fff; --suave: #f3f5f4; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 1.0625rem/1.55 system-ui, "Segoe UI", sans-serif; color: var(--texto); background: var(--fondo); }
+    main { width: min(1320px, 100% - 40px); margin: 0 auto; padding: 48px 0 80px; }
+    h1 { margin: 0 0 8px; font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.5rem); line-height: 1.15; }
+    p { margin: 0; color: var(--gris); max-width: 68ch; }
+    ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 24px; margin: 40px 0; padding: 0; list-style: none; }
+    h2 { margin: 16px 0 4px; font-size: 1.25rem; }
+    .fotos { display: grid; grid-template-columns: 3fr 1fr; gap: 8px; padding: 10px; height: 250px; background: var(--suave); border: 1px solid var(--linea); overflow: hidden; }
+    .fotos img { display: block; width: 100%; height: 228px; object-fit: cover; object-position: top left; }
+    .enlaces { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 10px; }
+    a { display: inline-block; padding: 8px 0; color: #14606a; font-weight: 600; text-underline-offset: 3px; }
+    :focus-visible { outline: 3px solid #14606a; outline-offset: 3px; }
+    @media (max-width: 1100px) { ul { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 640px) { ul { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Propuestas de rediseño</h1>
+    <p>Cada propuesta tiene la página de inicio y la de Faciales. Los demás enlaces abren las páginas del diseño actual. El idioma, el modo oscuro, las promociones y los precios funcionan como en el sitio.</p>
+    <ul>
+      <li>
+        <div class="fotos"><img src="capturas/actual-inicio-escritorio.webp" alt="Diseño actual en escritorio" /><img src="capturas/actual-inicio-celular.webp" alt="Diseño actual en celular" /></div>
+        <h2>Diseño actual</h2>
+        <p>El sitio como está hoy.</p>
+        <div class="enlaces"><a href="../index.html">Ver el inicio</a><a href="../Servicios/Faciales.html">Ver Faciales</a></div>
+      </li>
+      <li>
+        <div class="fotos"><img src="capturas/1-profesional-inicio-escritorio.webp" alt="Propuesta 1 en escritorio" /><img src="capturas/1-profesional-inicio-celular.webp" alt="Propuesta 1 en celular" /></div>
+        <h2>1. Profesional</h2>
+        <p>Un directorio ordenado con el azul petróleo del logo. Contacto, horario y dirección van juntos.</p>
+        <div class="enlaces"><a href="1-profesional/index.html">Ver el inicio</a><a href="1-profesional/Servicios/Faciales.html">Ver Faciales</a></div>
+      </li>
+      <li>
+        <div class="fotos"><img src="capturas/2-moderno-inicio-escritorio.webp" alt="Propuesta 2 en escritorio" /><img src="capturas/2-moderno-inicio-celular.webp" alt="Propuesta 2 en celular" /></div>
+        <h2>2. Moderno</h2>
+        <p>Mucho blanco, títulos enormes, el verde del logo como único acento y fotos con el corte de su hoja.</p>
+        <div class="enlaces"><a href="2-moderno/index.html">Ver el inicio</a><a href="2-moderno/Servicios/Faciales.html">Ver Faciales</a></div>
+      </li>
+      <li>
+        <div class="fotos"><img src="capturas/3-evolucion-inicio-escritorio.webp" alt="Propuesta 3 en escritorio" /><img src="capturas/3-evolucion-inicio-celular.webp" alt="Propuesta 3 en celular" /></div>
+        <h2>3. Evolución</h2>
+        <p>Los cafés, los degradados y los pósters de hoy, con otro orden y la reserva siempre a la mano en el celular.</p>
+        <div class="enlaces"><a href="3-evolucion/index.html">Ver el inicio</a><a href="3-evolucion/Servicios/Faciales.html">Ver Faciales</a></div>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
