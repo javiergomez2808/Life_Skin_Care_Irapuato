@@ -4,13 +4,13 @@ document.addEventListener("DOMContentLoaded", () => {
       htmlLang: "es",
       title: "Otros Servicios Estéticos en Irapuato | Life Skin Care",
       description:
-        "Tratamientos antiaging y eliminación de verrugas con Plasma Pen en Life Skin Care Irapuato, Guanajuato. Tecnología avanzada para el cuidado estético de tu piel.",
+        "Eliminación de verrugas con Plasma Pen en Life Skin Care Irapuato, Guanajuato. Tecnología avanzada para el cuidado estético de tu piel.",
       reserveNav: "Reserva",
       selectEs: "Español",
       heroPill: "Cuidado Estético Avanzado",
       heroTitle: "Otros Servicios",
       intro:
-        "Complementa tu cuidado estético con nuestros tratamientos antiaging y de eliminación de verrugas. Tecnología avanzada, resultados visibles y atención profesional en Irapuato.",
+        "Complementa tu cuidado estético con nuestro tratamiento de eliminación de verrugas. Tecnología avanzada, resultados visibles y atención profesional en Irapuato.",
       reserveUs: "Reserva con nosotros",
       backServices: "Volver a servicios",
       sectionTitle: "Tratamientos Disponibles",
@@ -47,13 +47,13 @@ document.addEventListener("DOMContentLoaded", () => {
       htmlLang: "en",
       title: "Other Aesthetic Services in Irapuato | Life Skin Care",
       description:
-        "Antiaging treatments and wart removal with Plasma Pen at Life Skin Care Irapuato, Guanajuato. Advanced technology for the aesthetic care of your skin.",
+        "Wart removal with Plasma Pen at Life Skin Care Irapuato, Guanajuato. Advanced technology for the aesthetic care of your skin.",
       reserveNav: "Book",
       selectEs: "Spanish",
       heroPill: "Advanced Aesthetic Care",
       heroTitle: "Other Services",
       intro:
-        "Complement your aesthetic care with our antiaging and wart removal treatments. Advanced technology, visible results and professional attention in Irapuato.",
+        "Complement your aesthetic care with our wart removal treatment. Advanced technology, visible results and professional attention in Irapuato.",
       reserveUs: "Book with us",
       backServices: "Back to services",
       sectionTitle: "Available Treatments",

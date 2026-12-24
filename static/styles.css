@@ -1,23 +1,16 @@
 :root {
-  --brown-950: #2f1b15;
   --brown-900: #4a2d24;
   --brown-700: #6b4336;
-  --brown-500: #8f6252;
-  --brown-300: #c59c88;
 
   --white-100: #fffdf9;
   --white-200: #f6eee8;
 
-  --sky-400: #7ec6dd;
-  --sky-300: #b9e1ef;
 
   --purple-500: #7f5bb2;
-  --purple-300: #b49ed5;
 
   --text: #2e1d17;
   --muted: #6e5348;
   --line: rgba(74, 45, 36, 0.18);
-  --focus-ring: rgba(127, 91, 178, 0.32);
 
   --shadow-soft: 0 16px 38px rgba(47, 27, 21, 0.2);
   --radius: 16px;
